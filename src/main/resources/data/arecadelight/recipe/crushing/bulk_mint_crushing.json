@@ -1,0 +1,12 @@
+{
+  "type": "create:crushing",
+  "ingredients": [ { "item": "arecadelight:bulk_mint" } ],
+  "results": [
+    { "item": "arecadelight:ancient_binlang_zha" },
+    { "item": "arecadelight:ancient_binlang_zha", "chance": 0.3 },
+    { "item": "minecraft:iron_nugget", "count": 3, "chance": 0.4 },
+    { "item": "minecraft:iron_nugget", "count": 3, "chance": 0.2 },
+    { "item": "arecadelight:mixed_ancient_debris", "chance": 0.3 }
+  ],
+  "processingTime": 250
+}

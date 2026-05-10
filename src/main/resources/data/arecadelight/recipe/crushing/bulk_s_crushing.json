@@ -1,0 +1,17 @@
+{
+  "type": "create:crushing",
+  "ingredients": [ { "item": "arecadelight:bulk_yuangu_hecheng_tianxia_s" } ],
+  "results": [
+    { "item": "arecadelight:ancient_binlang_zha", "count": 2 },
+    { "item": "arecadelight:ancient_binlang_zha", "chance": 0.8 },
+    { "item": "minecraft:gold_nugget", "count": 8, "chance": 0.6 },
+    { "item": "minecraft:gold_nugget", "count": 8, "chance": 0.3 },
+    { "item": "minecraft:gold_ingot", "chance": 0.8 },
+    { "item": "minecraft:diamond", "chance": 0.35 },
+    { "item": "minecraft:netherite_scrap", "chance": 0.25 },
+    { "item": "arecadelight:mixed_ancient_debris", "chance": 0.5 },
+    { "item": "arecadelight:ancient_essence", "chance": 0.4 },
+    { "item": "arecadelight:daguo_alloy_ingot", "chance": 0.15 }
+  ],
+  "processingTime": 600
+}

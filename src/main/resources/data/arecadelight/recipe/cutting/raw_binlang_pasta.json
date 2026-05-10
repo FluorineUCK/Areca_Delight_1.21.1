@@ -1,0 +1,10 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    { "item": "arecadelight:binlang_dough" }
+  ],
+  "tool": { "tag": "farmersdelight:tools/knives" },
+  "result": [
+    { "item": "arecadelight:raw_binlang_pasta", "count": 1 }
+  ]
+}

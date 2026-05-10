@@ -1,0 +1,19 @@
+{
+  "type": "create:deploying",
+  "ingredients": [
+    {
+      "item": "arecadelight:antique_binlang"
+    },
+    [
+      { "tag": "forge:tools/axes" },
+      { "tag": "farmersdelight:tools/knives" }
+    ]
+  ],
+  "results": [
+    {
+      "item": "arecadelight:ancient_binlang",
+      "count": 2
+    }
+  ],
+  "keepHeldItem": true
+}

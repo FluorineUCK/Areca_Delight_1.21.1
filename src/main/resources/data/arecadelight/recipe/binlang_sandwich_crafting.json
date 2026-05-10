@@ -1,0 +1,28 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    " A ",
+                    "BCB",
+                    " A "
+                ],
+    "key":  {
+                "A":  {
+                          "item":  "arecadelight:binlang_bread"
+                      },
+                "B":  [
+                          {
+                              "item":  "farmersdelight:cabbage"
+                          },
+                          {
+                              "item":  "farmersdelight:cabbage_leaf"
+                          }
+                      ],
+                "C":  {
+                          "item":  "arecadelight:binlang_fried_egg"
+                      }
+            },
+    "result":  {
+                   "count":  2,
+                   "id":  "arecadelight:binlang_sandwich"
+               }
+}

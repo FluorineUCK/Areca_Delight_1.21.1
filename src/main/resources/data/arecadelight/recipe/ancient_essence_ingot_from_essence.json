@@ -1,0 +1,17 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    "###",
+                    "###",
+                    "###"
+                ],
+    "key":  {
+                "#":  {
+                          "item":  "arecadelight:ancient_essence"
+                      }
+            },
+    "result":  {
+                   "count":  1,
+                   "id":  "arecadelight:ancient_essence_ingot"
+               }
+}

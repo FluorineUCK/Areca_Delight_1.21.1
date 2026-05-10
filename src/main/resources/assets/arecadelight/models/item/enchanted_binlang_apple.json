@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "arecadelight:item/enchanted_binlang_apple"
+  }
+}

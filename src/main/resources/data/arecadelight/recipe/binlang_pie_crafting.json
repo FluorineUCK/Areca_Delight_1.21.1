@@ -1,0 +1,42 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    "OAO",
+                    "BEB",
+                    "CDC"
+                ],
+    "key":  {
+                "O":  [
+                          {
+                              "item":  "arecadelight:yasuo_daguo"
+                          },
+                          {
+                              "item":  "arecadelight:compressed_ancient_binlang"
+                          }
+                      ],
+                "A":  {
+                          "tag":  "forge:milk"
+                      },
+                "B":  {
+                          "item":  "arecadelight:binlang_dough"
+                      },
+                "C":  [
+                          {
+                              "item":  "minecraft:carrot"
+                          },
+                          {
+                              "item":  "farmersdelight:onion"
+                          }
+                      ],
+                "D":  {
+                          "item":  "minecraft:bowl"
+                      },
+                "E":  {
+                          "tag":  "forge:eggs"
+                      }
+            },
+    "result":  {
+                   "count":  1,
+                   "id":  "arecadelight:binlang_pie"
+               }
+}

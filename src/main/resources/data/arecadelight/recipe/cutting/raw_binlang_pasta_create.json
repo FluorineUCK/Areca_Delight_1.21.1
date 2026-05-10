@@ -1,0 +1,14 @@
+{
+  "type": "create:cutting",
+  "ingredients": [
+    {
+      "item": "arecadelight:binlang_dough"
+    }
+  ],
+  "results": [
+    {
+      "item": "arecadelight:raw_binlang_pasta"
+    }
+  ],
+  "processingTime": 50
+}

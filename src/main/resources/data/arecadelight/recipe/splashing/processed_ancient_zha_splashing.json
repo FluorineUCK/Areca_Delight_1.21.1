@@ -1,0 +1,17 @@
+{
+  "type": "create:splashing",
+  "ingredients": [{ "item": "arecadelight:processed_ancient_binlang_zha" }],
+  "results": [
+    { "item": "minecraft:clay_ball", "chance": 0.6 },
+    { "item": "minecraft:amethyst_shard", "chance": 0.4 },
+    { "item": "create:copper_nugget", "chance": 0.25 },
+    { "item": "create:zinc_nugget", "chance": 0.25 },
+    { "item": "minecraft:iron_nugget", "chance": 0.18 },
+    { "item": "minecraft:gold_nugget", "chance": 0.13 },
+    { "item": "arecadelight:mixed_ancient_debris", "chance": 0.1 },
+    { "item": "minecraft:emerald", "chance": 0.06 },
+    { "item": "minecraft:diamond", "chance": 0.04 },
+    { "item": "arecadelight:ancient_essence", "chance": 0.005 }
+  ],
+  "processingTime": 200
+}

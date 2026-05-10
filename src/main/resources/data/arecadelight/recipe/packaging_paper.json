@@ -1,0 +1,15 @@
+{
+    "type":  "minecraft:crafting_shapeless",
+    "ingredients":  [
+                        {
+                            "item":  "arecadelight:binlang_shuye"
+                        },
+                        {
+                            "item":  "arecadelight:binlang_shuye"
+                        }
+                    ],
+    "result":  {
+                   "count":  1,
+                   "id":  "arecadelight:packaging_paper"
+               }
+}

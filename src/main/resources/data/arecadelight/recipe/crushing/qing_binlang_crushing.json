@@ -1,0 +1,6 @@
+{
+  "type": "create:crushing",
+  "ingredients": [ { "item": "arecadelight:qing_binlang" } ],
+  "results": [ { "item": "arecadelight:binlang_zha" } ],
+  "processingTime": 100
+}

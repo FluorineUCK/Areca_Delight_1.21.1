@@ -1,0 +1,13 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    { "item": "farmersdelight:onion" },
+    { "tag": "forge:raw_chicken" },
+    [ { "tag": "forge:salad_ingredients" }, { "item": "farmersdelight:cabbage" } ],
+    [ { "item": "arecadelight:daguo" }, { "item": "arecadelight:cuzhi_daguo" } ],
+    [ { "item": "arecadelight:daguo" }, { "item": "arecadelight:cuzhi_daguo" } ],
+    { "item": "minecraft:bowl" }
+  ],
+  "results": [ { "item": "arecadelight:stir_fried_chicken_with_binlang" } ],
+  "heatRequirement": "heated"
+}

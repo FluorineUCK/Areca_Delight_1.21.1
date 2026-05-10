@@ -1,0 +1,13 @@
+{
+  "type": "create:deploying",
+  "ingredients": [
+    { "item": "arecadelight:binlang_zha_compressed_block" },
+    [
+      { "item": "arecadelight:daguo_alloy_ingot" },
+      { "item": "arecadelight:ancient_essence_ingot" }
+    ]
+  ],
+  "results": [
+    { "item": "create:andesite_casing", "count": 16 }
+  ]
+}

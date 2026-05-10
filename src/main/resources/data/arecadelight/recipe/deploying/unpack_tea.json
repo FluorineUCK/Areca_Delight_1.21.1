@@ -1,0 +1,11 @@
+{
+  "type": "create:deploying",
+  "ingredients": [
+    { "item": "arecadelight:pack_tea" },
+    { "tag": "minecraft:axes" }
+  ],
+  "results": [
+    { "item": "arecadelight:bulk_tea", "count": 6 }
+  ],
+  "keepHeldItem": true
+}

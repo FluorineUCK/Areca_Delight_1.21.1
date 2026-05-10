@@ -1,0 +1,20 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    "###",
+                    "#O#",
+                    "###"
+                ],
+    "key":  {
+                "#":  {
+                          "item":  "arecadelight:ancient_binlang"
+                      },
+                "O":  {
+                          "item":  "arecadelight:binlang_oil_bucket"
+                      }
+            },
+    "result":  {
+                   "count":  8,
+                   "id":  "arecadelight:crude_ancient_binlang"
+               }
+}

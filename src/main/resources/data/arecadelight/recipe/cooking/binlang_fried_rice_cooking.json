@@ -1,0 +1,43 @@
+{
+    "type":  "farmersdelight:cooking",
+    "ingredients":  [
+                        {
+                            "item":  "farmersdelight:rice"
+                        },
+                        [
+                            {
+                                "tag":  "forge:crops/carrot"
+                            },
+                            {
+                                "tag":  "forge:crops/onion"
+                            }
+                        ],
+                        [
+                            {
+                                "item":  "arecadelight:daguo"
+                            },
+                            {
+                                "item":  "arecadelight:cuzhi_daguo"
+                            }
+                        ],
+                        [
+                            {
+                                "item":  "arecadelight:daguo"
+                            },
+                            {
+                                "item":  "arecadelight:cuzhi_daguo"
+                            }
+                        ],
+                        {
+                            "item":  "arecadelight:binlang_fried_egg"
+                        }
+                    ],
+    "result":  {
+                   "id":  "arecadelight:binlang_fried_rice"
+               },
+    "container":  {
+                      "item":  "minecraft:bowl"
+                  },
+    "experience":  0.4,
+    "cookingtime":  200
+}

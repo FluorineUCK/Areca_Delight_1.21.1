@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "arecadelight:compressed_ancient_zha"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "arecadelight:blocks/compressed_ancient_zha_block"
+}

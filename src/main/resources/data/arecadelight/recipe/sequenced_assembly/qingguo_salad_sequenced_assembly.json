@@ -1,0 +1,24 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": { "item": "minecraft:bowl" },
+  "transitionalItem": { "item": "minecraft:bowl" },
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [ { "item": "minecraft:bowl" }, { "item": "arecadelight:qing_binlang" } ],
+      "results": [ { "item": "minecraft:bowl" } ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [ { "item": "minecraft:bowl" }, { "item": "arecadelight:qing_binlang" } ],
+      "results": [ { "item": "minecraft:bowl" } ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [ { "item": "minecraft:bowl" }, [ { "item": "minecraft:bone_meal" }, { "item": "arecadelight:shihui_fen" } ] ],
+      "results": [ { "item": "minecraft:bowl" } ]
+    }
+  ],
+  "results": [ { "item": "arecadelight:qingguo_salad" } ],
+  "loops": 1
+}

@@ -1,0 +1,10 @@
+{
+  "type": "create:deploying",
+  "ingredients": [
+    { "item": "arecadelight:unpacked_reweiwang" },
+    { "item": "arecadelight:packaging_paper" }
+  ],
+  "results": [
+    { "item": "arecadelight:pack_reweiwang" }
+  ]
+}

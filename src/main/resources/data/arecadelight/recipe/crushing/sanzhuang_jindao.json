@@ -1,0 +1,11 @@
+{
+  "type": "create:crushing",
+  "ingredients": [{ "item": "arecadelight:sanzhuang_jindao" }],
+  "results": [
+    { "item": "arecadelight:binlang_zha" },
+    { "item": "arecadelight:binlang_zha", "chance": 0.4 },
+    { "item": "minecraft:iron_nugget", "chance": 0.2 },
+    { "item": "arecadelight:packaging_paper", "chance": 0.05 }
+  ],
+  "processingTime": 250
+}

@@ -1,0 +1,18 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    { "item": "arecadelight:cuzhi_daguo" },
+    { "item": "arecadelight:cuzhi_daguo" },
+    { "item": "arecadelight:cuzhi_daguo" },
+    { "item": "arecadelight:cuzhi_daguo" },
+    { "item": "minecraft:sweet_berries" },
+    { "item": "minecraft:sweet_berries" },
+    { "item": "minecraft:bone_meal" },
+    { "item": "minecraft:bone_meal" },
+    { "item": "minecraft:bone_meal" },
+    { "fluid": "minecraft:water", "amount": 250 }
+  ],
+  "results": [
+    { "item": "arecadelight:unpacked_gouju_binlang" }
+  ]
+}

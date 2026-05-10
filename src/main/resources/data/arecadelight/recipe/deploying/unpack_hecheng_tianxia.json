@@ -1,0 +1,11 @@
+{
+  "type": "create:deploying",
+  "ingredients": [
+    { "item": "arecadelight:hecheng_tianxia" },
+    { "tag": "minecraft:axes" }
+  ],
+  "results": [
+    { "item": "arecadelight:sanzhuang_hecheng_tianxia", "count": 6 }
+  ],
+  "keepHeldItem": true
+}

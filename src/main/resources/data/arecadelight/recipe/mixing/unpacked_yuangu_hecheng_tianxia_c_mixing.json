@@ -1,0 +1,14 @@
+{
+  "type": "create:mixing",
+  "heatRequirement": "heated",
+  "ingredients": [
+    { "item": "arecadelight:bulk_reweiwang" }, { "item": "arecadelight:bulk_reweiwang" }, { "item": "arecadelight:bulk_reweiwang" },
+    { "item": "arecadelight:bulk_reweiwang" }, { "item": "arecadelight:bulk_reweiwang" }, { "item": "arecadelight:bulk_reweiwang" },
+    { "item": "arecadelight:shihui_fen" }, { "item": "arecadelight:shihui_fen" }, { "item": "arecadelight:shihui_fen" }, { "item": "arecadelight:shihui_fen" },
+    { "item": "arecadelight:sculk_powder" }, { "item": "arecadelight:sculk_powder" }, { "item": "arecadelight:sculk_powder" },
+    { "fluid": "arecadelight:binlang_oil", "amount": 250 }
+  ],
+  "results": [
+    { "item": "arecadelight:unpacked_yuangu_hecheng_tianxia_c" }
+  ]
+}

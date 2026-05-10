@@ -1,0 +1,8 @@
+{
+  "type": "create:filling",
+  "ingredients": [
+    { "item": "arecadelight:ancient_binlang" },
+    { "fluid": "arecadelight:binlang_oil", "amount": 100 }
+  ],
+  "results": [ { "item": "arecadelight:crude_ancient_binlang" } ]
+}

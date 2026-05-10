@@ -1,0 +1,12 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    [ { "item": "arecadelight:daguo" }, { "item": "arecadelight:cuzhi_daguo" } ],
+    { "tag": "forge:salad_ingredients/cabbage" },
+    [ { "tag": "forge:crops/carrot" }, { "tag": "forge:crops/onion" } ]
+  ],
+  "results": [
+    { "item": "arecadelight:binlang_veggie_roll" }
+  ],
+  "heatRequirement": "heated"
+}

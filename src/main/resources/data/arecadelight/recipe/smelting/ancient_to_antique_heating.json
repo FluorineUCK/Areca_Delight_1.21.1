@@ -1,0 +1,11 @@
+{
+  "type": "create:smoking",
+  "ingredients": [
+    { "item": "arecadelight:ancient_daguo" }
+  ],
+  "results": [
+    { "item": "arecadelight:antique_binlang" }
+
+  ],
+  "processingTime": 200
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/bow",
+  "textures": {
+    "layer0": "arecadelight:item/compressed_binlang_bow_pulling_2"
+  }
+}

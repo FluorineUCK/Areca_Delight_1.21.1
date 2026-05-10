@@ -1,0 +1,12 @@
+{
+    "type":  "minecraft:crafting_shapeless",
+    "ingredients":  [
+                        {
+                            "item":  "arecadelight:antique_binlang"
+                        }
+                    ],
+    "result":  {
+                   "count":  1,
+                   "id":  "arecadelight:ancient_binlang"
+               }
+}

@@ -1,0 +1,11 @@
+{
+    "type":  "minecraft:smelting",
+    "ingredient":  {
+                       "item":  "arecadelight:mixed_ancient_debris"
+                   },
+    "result":  {
+                   "id":  "minecraft:sculk"
+               },
+    "experience":  1.0,
+    "cookingtime":  200
+}

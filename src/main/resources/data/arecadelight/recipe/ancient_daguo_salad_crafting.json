@@ -1,0 +1,25 @@
+{
+    "type":  "minecraft:crafting_shapeless",
+    "ingredients":  [
+                        {
+                            "item":  "minecraft:bowl"
+                        },
+                        {
+                            "item":  "arecadelight:ancient_daguo"
+                        },
+                        {
+                            "item":  "arecadelight:ancient_daguo"
+                        },
+                        [
+                            {
+                                "item":  "minecraft:bone_meal"
+                            },
+                            {
+                                "item":  "arecadelight:shihui_fen"
+                            }
+                        ]
+                    ],
+    "result":  {
+                   "id":  "arecadelight:ancient_daguo_salad"
+               }
+}

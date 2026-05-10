@@ -1,0 +1,14 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    { "item": "arecadelight:binlang_dough" },
+    [ { "item": "arecadelight:daguo" }, { "item": "arecadelight:cuzhi_daguo" } ],
+    [ { "item": "arecadelight:daguo" }, { "item": "arecadelight:cuzhi_daguo" } ],
+    { "tag": "forge:salad_ingredients/cabbage" },
+    { "item": "arecadelight:binlang_shuye" }
+  ],
+  "results": [
+    { "item": "arecadelight:binlang_dumpling", "count": 2 }
+  ],
+  "heatRequirement": "heated"
+}

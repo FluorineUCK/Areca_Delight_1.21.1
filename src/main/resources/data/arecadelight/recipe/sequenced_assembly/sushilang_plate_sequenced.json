@@ -1,0 +1,51 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": { "item": "minecraft:bowl" },
+  "transitionalItem": { "item": "minecraft:bowl" },
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [ { "item": "minecraft:bowl" }, { "item": "arecadelight:ancient_binlang_sushi" } ],
+      "results": [ { "item": "minecraft:bowl" } ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [ { "item": "minecraft:bowl" }, { "item": "arecadelight:ancient_binlang_sushi" } ],
+      "results": [ { "item": "minecraft:bowl" } ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [ { "item": "minecraft:bowl" }, { "item": "arecadelight:ancient_binlang_sushi" } ],
+      "results": [ { "item": "minecraft:bowl" } ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [ { "item": "minecraft:bowl" }, { "item": "arecadelight:binlang_sushi" } ],
+      "results": [ { "item": "minecraft:bowl" } ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [ { "item": "minecraft:bowl" }, { "item": "arecadelight:binlang_sushi" } ],
+      "results": [ { "item": "minecraft:bowl" } ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [ { "item": "minecraft:bowl" }, { "item": "arecadelight:binlang_sushi" } ],
+      "results": [ { "item": "minecraft:bowl" } ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [ { "item": "minecraft:bowl" }, { "item": "arecadelight:golden_binlang_sushi" } ],
+      "results": [ { "item": "minecraft:bowl" } ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [ { "item": "minecraft:bowl" }, { "item": "arecadelight:golden_binlang_sushi" } ],
+      "results": [ { "item": "minecraft:bowl" } ]
+    }
+  ],
+  "results": [
+    { "item": "arecadelight:sushilang_plate", "chance": 1.0 }
+  ],
+  "loops": 1
+}

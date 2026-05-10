@@ -1,0 +1,23 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    "SIS",
+                    "IEI",
+                    "SIS"
+                ],
+    "key":  {
+                "S":  {
+                          "item":  "minecraft:sculk"
+                      },
+                "I":  {
+                          "item":  "arecadelight:daguo_alloy_ingot"
+                      },
+                "E":  {
+                          "item":  "arecadelight:qing_binlang"
+                      }
+            },
+    "result":  {
+                   "count":  1,
+                   "id":  "arecadelight:ancient_daguo"
+               }
+}

@@ -1,0 +1,42 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    "OOO",
+                    "AAA",
+                    "BCB"
+                ],
+    "key":  {
+                "O":  [
+                          {
+                              "item":  "arecadelight:daguo"
+                          },
+                          {
+                              "item":  "arecadelight:cuzhi_daguo"
+                          }
+                      ],
+                "A":  [
+                          {
+                              "item":  "arecadelight:sanzhuang_jindao"
+                          },
+                          {
+                              "item":  "arecadelight:sanzhuang_gouju_binlang"
+                          },
+                          {
+                              "item":  "arecadelight:sanzhuang_jingpin_daguo"
+                          },
+                          {
+                              "item":  "arecadelight:sanzhuang_hecheng_tianxia"
+                          }
+                      ],
+                "B":  {
+                          "item":  "arecadelight:binlang_shuye"
+                      },
+                "C":  {
+                          "item":  "minecraft:bowl"
+                      }
+            },
+    "result":  {
+                   "count":  1,
+                   "id":  "arecadelight:binlang_platter"
+               }
+}

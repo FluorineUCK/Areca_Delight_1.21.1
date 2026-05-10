@@ -1,0 +1,7 @@
+{
+  "type": "create:smoking",
+  "ingredients": [{ "item": "arecadelight:qing_binlang" }],
+  "results": [{ "item": "arecadelight:binlang" }
+  ],
+  "processingTime": 200
+}

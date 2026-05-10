@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "has_leaf=true": {
+      "model": "arecadelight:block/binlang_leaves_full"
+    },
+    "has_leaf=false": {
+      "model": "arecadelight:block/binlang_leaves_empty"
+    }
+  }
+}

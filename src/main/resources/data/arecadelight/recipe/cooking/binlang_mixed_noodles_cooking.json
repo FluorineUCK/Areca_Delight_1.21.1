@@ -1,0 +1,60 @@
+{
+    "type":  "farmersdelight:cooking",
+    "ingredients":  [
+                        [
+                            {
+                                "item":  "arecadelight:daguo"
+                            },
+                            {
+                                "item":  "arecadelight:cuzhi_daguo"
+                            }
+                        ],
+                        [
+                            {
+                                "item":  "arecadelight:daguo"
+                            },
+                            {
+                                "item":  "arecadelight:cuzhi_daguo"
+                            }
+                        ],
+                        {
+                            "item":  "arecadelight:raw_binlang_pasta"
+                        },
+                        [
+                            {
+                                "item":  "farmersdelight:onion"
+                            },
+                            {
+                                "item":  "farmersdelight:cabbage"
+                            },
+                            {
+                                "item":  "farmersdelight:cabbage_leaf"
+                            },
+                            {
+                                "item":  "minecraft:carrot"
+                            }
+                        ],
+                        [
+                            {
+                                "item":  "farmersdelight:onion"
+                            },
+                            {
+                                "item":  "farmersdelight:cabbage"
+                            },
+                            {
+                                "item":  "farmersdelight:cabbage_leaf"
+                            },
+                            {
+                                "item":  "minecraft:carrot"
+                            }
+                        ]
+                    ],
+    "result":  {
+                   "id":  "arecadelight:binlang_mixed_noodles"
+               },
+    "container":  {
+                      "item":  "minecraft:bowl"
+                  },
+    "experience":  1.0,
+    "cookingtime":  200
+}

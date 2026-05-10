@@ -1,0 +1,19 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": { "item": "farmersdelight:cooked_rice" },
+  "transitionalItem": { "item": "farmersdelight:cooked_rice" },
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [ { "item": "farmersdelight:cooked_rice" }, { "item": "arecadelight:golden_binlang" } ],
+      "results": [ { "item": "farmersdelight:cooked_rice" } ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [ { "item": "farmersdelight:cooked_rice" }, { "item": "arecadelight:golden_binlang" } ],
+      "results": [ { "item": "farmersdelight:cooked_rice" } ]
+    }
+  ],
+  "results": [ { "item": "arecadelight:golden_binlang_sushi", "count": 2 } ],
+  "loops": 1
+}

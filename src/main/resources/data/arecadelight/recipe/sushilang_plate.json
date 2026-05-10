@@ -1,0 +1,26 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    "OOO",
+                    "AAA",
+                    "BCB"
+                ],
+    "key":  {
+                "O":  {
+                          "item":  "arecadelight:ancient_binlang_sushi"
+                      },
+                "A":  {
+                          "item":  "arecadelight:binlang_sushi"
+                      },
+                "B":  {
+                          "item":  "arecadelight:golden_binlang_sushi"
+                      },
+                "C":  {
+                          "item":  "minecraft:bowl"
+                      }
+            },
+    "result":  {
+                   "count":  1,
+                   "id":  "arecadelight:sushilang_plate"
+               }
+}

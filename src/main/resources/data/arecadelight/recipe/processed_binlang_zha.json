@@ -1,0 +1,20 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    "ZZZ",
+                    "ZSZ",
+                    "ZZZ"
+                ],
+    "key":  {
+                "Z":  {
+                          "item":  "arecadelight:binlang_zha"
+                      },
+                "S":  {
+                          "item":  "arecadelight:shihui_fen"
+                      }
+            },
+    "result":  {
+                   "count":  8,
+                   "id":  "arecadelight:processed_binlang_zha"
+               }
+}

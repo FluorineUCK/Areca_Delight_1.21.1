@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "arecadelight:block/binlang_fried_egg_block" },
+    "facing=east": { "model": "arecadelight:block/binlang_fried_egg_block", "y": 90 },
+    "facing=south": { "model": "arecadelight:block/binlang_fried_egg_block", "y": 180 },
+    "facing=west": { "model": "arecadelight:block/binlang_fried_egg_block", "y": 270 }
+  }
+}

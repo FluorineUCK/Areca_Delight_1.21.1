@@ -1,0 +1,8 @@
+{
+  "type": "create:filling",
+  "ingredients": [
+    { "item": "arecadelight:binlang_bread" },
+    { "fluid": "minecraft:milk", "amount": 250 }
+  ],
+  "results": [ { "item": "arecadelight:cream_binlang_bread" } ]
+}

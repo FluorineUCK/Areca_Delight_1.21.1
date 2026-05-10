@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "arecadelight:item/stir_fried_binlang_with_chili"
+  }
+}

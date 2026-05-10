@@ -1,0 +1,10 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    { "item": "arecadelight:shihui_fen" }, { "item": "arecadelight:shihui_fen" },
+    { "item": "arecadelight:sculk_powder" }, { "item": "arecadelight:sculk_powder" }
+  ],
+  "results": [
+    { "item": "arecadelight:mixed_ancient_debris" , "count": 4}
+  ]
+}

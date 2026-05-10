@@ -1,0 +1,30 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    "CCC",
+                    "CYC",
+                    "SBS"
+                ],
+    "key":  {
+                "C":  {
+                          "item":  "arecadelight:crude_ancient_binlang"
+                      },
+                "Y":  {
+                          "item":  "arecadelight:compressed_ancient_binlang"
+                      },
+                "S":  {
+                          "item":  "arecadelight:sculk_powder"
+                      },
+                "B":  [
+                          {
+                              "item":  "arecadelight:shihui_fen"
+                          },
+                          {
+                              "item":  "minecraft:bone_meal"
+                          }
+                      ]
+            },
+    "result":  {
+                   "id":  "arecadelight:unpacked_reweiwang"
+               }
+}

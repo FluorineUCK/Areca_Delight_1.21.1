@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "arecadelight:block/ancient_daguo_sapling"
+  }
+}

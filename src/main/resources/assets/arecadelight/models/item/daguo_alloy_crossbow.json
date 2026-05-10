@@ -1,0 +1,13 @@
+{
+  "parent": "minecraft:item/crossbow",
+  "textures": {
+    "layer0": "arecadelight:item/daguo_alloy_crossbow_standby"
+  },
+  "overrides": [
+    { "predicate": { "pulling": 1 }, "model": "arecadelight:item/daguo_alloy_crossbow_pulling_0" },
+    { "predicate": { "pulling": 1, "pull": 0.58 }, "model": "arecadelight:item/daguo_alloy_crossbow_pulling_1" },
+    { "predicate": { "pulling": 1, "pull": 1.0 }, "model": "arecadelight:item/daguo_alloy_crossbow_pulling_2" },
+    { "predicate": { "charged": 1 }, "model": "arecadelight:item/daguo_alloy_crossbow_arrow" },
+    { "predicate": { "charged": 1, "firework": 1 }, "model": "arecadelight:item/daguo_alloy_crossbow_firework" }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "type": "create:filling",
+  "ingredients": [
+    { "item": "arecadelight:daguo" },
+    { "fluid": "arecadelight:binlang_oil", "amount": 100 }
+  ],
+  "results": [{ "item": "arecadelight:cuzhi_daguo" }]
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "arecadelight:item/ancient_essence_hoe"
+  }
+}

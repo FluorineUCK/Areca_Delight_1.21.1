@@ -1,0 +1,11 @@
+{
+    "type":  "minecraft:smelting",
+    "ingredient":  {
+                       "item":  "arecadelight:ancient_daguo_sapling"
+                   },
+    "result":  {
+                   "id":  "arecadelight:antique_binlang"
+               },
+    "experience":  0.5,
+    "cookingtime":  200
+}

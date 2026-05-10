@@ -1,0 +1,19 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    "III",
+                    "IDI",
+                    "III"
+                ],
+    "key":  {
+                "I":  {
+                          "item":  "minecraft:gold_ingot"
+                      },
+                "D":  {
+                          "item":  "arecadelight:cuzhi_daguo"
+                      }
+            },
+    "result":  {
+                   "id":  "arecadelight:golden_binlang"
+               }
+}

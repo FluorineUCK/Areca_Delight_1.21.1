@@ -1,0 +1,43 @@
+{
+    "type":  "farmersdelight:cooking",
+    "ingredients":  [
+                        {
+                            "item":  "farmersdelight:onion"
+                        },
+                        {
+                            "tag":  "forge:raw_chicken"
+                        },
+                        [
+                            {
+                                "tag":  "forge:salad_ingredients"
+                            },
+                            {
+                                "item":  "farmersdelight:cabbage"
+                            }
+                        ],
+                        [
+                            {
+                                "item":  "arecadelight:daguo"
+                            },
+                            {
+                                "item":  "arecadelight:cuzhi_daguo"
+                            }
+                        ],
+                        [
+                            {
+                                "item":  "arecadelight:daguo"
+                            },
+                            {
+                                "item":  "arecadelight:cuzhi_daguo"
+                            }
+                        ]
+                    ],
+    "result":  {
+                   "id":  "arecadelight:stir_fried_chicken_with_binlang"
+               },
+    "container":  {
+                      "item":  "minecraft:bowl"
+                  },
+    "experience":  1.0,
+    "cookingtime":  200
+}

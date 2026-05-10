@@ -1,0 +1,15 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    { "item": "arecadelight:cuzhi_daguo" },
+    { "item": "arecadelight:cuzhi_daguo" },
+    { "item": "arecadelight:cuzhi_daguo" },
+    { "item": "arecadelight:cuzhi_daguo" },
+    { "item": "arecadelight:shihui_fen" },
+    { "item": "arecadelight:shihui_fen" },
+    { "fluid": "minecraft:milk", "amount": 250 }
+  ],
+  "results": [
+    { "item": "arecadelight:unpacked_jingpin_daguo" }
+  ]
+}

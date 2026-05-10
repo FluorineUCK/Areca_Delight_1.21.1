@@ -1,0 +1,17 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    { "item": "arecadelight:cuzhi_daguo" },
+    { "item": "arecadelight:cuzhi_daguo" },
+    { "item": "arecadelight:cuzhi_daguo" },
+    { "item": "arecadelight:cuzhi_daguo" },
+    { "item": "arecadelight:shihui_fen" },
+    { "item": "arecadelight:shihui_fen" },
+    { "item": "arecadelight:shihui_fen" },
+    { "item": "arecadelight:shihui_fen" },
+    { "fluid": "arecadelight:binlang_oil", "amount": 250 }
+  ],
+  "results": [
+    { "item": "arecadelight:unpacked_hecheng_tianxia" }
+  ]
+}

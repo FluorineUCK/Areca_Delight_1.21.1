@@ -1,0 +1,15 @@
+{
+    "type":  "minecraft:smithing_transform",
+    "addition":  {
+                     "item":  "arecadelight:ancient_essence_ingot"
+                 },
+    "base":  {
+                 "item":  "arecadelight:daguo_alloy_chestplate"
+             },
+    "template":  {
+                     "item":  "arecadelight:ancient_essence_upgrade_smithing_template"
+                 },
+    "result":  {
+                   "id":  "arecadelight:ancient_essence_chestplate"
+               }
+}

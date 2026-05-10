@@ -1,0 +1,20 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "minecraft:smooth_stone"
+    }
+  ],
+  "results": [
+    {
+      "item": "arecadelight:shihui_fen",
+      "count": 3
+    },
+    {
+      "item": "arecadelight:shihui_fen",
+      "count": 2,
+      "chance": 0.5
+    }
+  ],
+  "processingTime": 250
+}

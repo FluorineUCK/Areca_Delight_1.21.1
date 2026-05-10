@@ -1,0 +1,12 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    { "item": "arecadelight:binlang_shuye" },
+    { "item": "arecadelight:ancient_daguo" },
+    { "item": "arecadelight:shihui_fen" },
+    { "item": "arecadelight:shihui_fen" }
+  ],
+  "results": [
+    { "item": "arecadelight:simple_ancient_daguo" , "count": 2}
+  ]
+}

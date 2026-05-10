@@ -1,0 +1,6 @@
+{
+  "type": "create:mixing",
+  "ingredients": [{ "item": "arecadelight:binlang_log" }],
+  "results": [{ "fluid": "arecadelight:binlang_oil", "amount": 200 }],
+  "heatRequirement": "none"
+}

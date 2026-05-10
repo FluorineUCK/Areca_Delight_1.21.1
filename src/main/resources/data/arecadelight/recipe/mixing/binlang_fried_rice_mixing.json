@@ -1,0 +1,15 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    { "item": "farmersdelight:rice" },
+    { "tag": "forge:crops/carrot" },
+    [ { "item": "arecadelight:daguo" }, { "item": "arecadelight:cuzhi_daguo" } ],
+    [ { "item": "arecadelight:daguo" }, { "item": "arecadelight:cuzhi_daguo" } ],
+    { "item": "arecadelight:binlang_fried_egg" },
+    { "item": "minecraft:bowl" }
+  ],
+  "results": [
+    { "item": "arecadelight:binlang_fried_rice" }
+  ],
+  "heatRequirement": "heated"
+}

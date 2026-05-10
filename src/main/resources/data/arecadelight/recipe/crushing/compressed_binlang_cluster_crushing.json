@@ -1,0 +1,12 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    { "item": "arecadelight:compressed_binlang_cluster" }
+  ],
+  "results": [
+    { "item": "arecadelight:binlang_zha", "count": 3 },
+    { "item": "arecadelight:crude_daguo_alloy", "count": 1 },
+    { "item": "arecadelight:binlang_zha", "count": 2, "chance": 0.6 }
+  ],
+  "processingTime": 500
+}

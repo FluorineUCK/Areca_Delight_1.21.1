@@ -1,0 +1,11 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    { "item": "arecadelight:ancient_binlang" }, { "item": "arecadelight:ancient_binlang" },
+    { "item": "arecadelight:ancient_binlang" }, { "item": "arecadelight:ancient_binlang" },
+    { "item": "arecadelight:ancient_binlang" }, { "item": "arecadelight:ancient_binlang" },
+    { "item": "arecadelight:ancient_binlang" }, { "item": "arecadelight:ancient_binlang" },
+    { "item": "arecadelight:ancient_binlang" }
+  ],
+  "results": [ { "item": "arecadelight:compressed_ancient_binlang" } ]
+}

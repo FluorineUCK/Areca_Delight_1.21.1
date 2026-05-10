@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "particle": "arecadelight:block/daguo_workstation_side",
+    "down": "arecadelight:block/daguo_workstation_top",
+    "up": "arecadelight:block/daguo_workstation_top",
+    "north": "arecadelight:block/daguo_workstation_side",
+    "east": "arecadelight:block/daguo_workstation_side",
+    "south": "arecadelight:block/daguo_workstation_side",
+    "west": "arecadelight:block/daguo_workstation_side"
+  }
+}

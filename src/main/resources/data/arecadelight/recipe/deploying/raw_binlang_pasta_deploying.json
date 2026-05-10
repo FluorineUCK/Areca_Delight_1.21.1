@@ -1,0 +1,16 @@
+{
+  "type": "create:deploying",
+  "ingredients": [
+    {
+      "item": "arecadelight:binlang_dough"
+    },
+    {
+      "tag": "farmersdelight:tools/knives"
+    }
+  ],
+  "results": [
+    {
+      "item": "arecadelight:raw_binlang_pasta"
+    }
+  ]
+}

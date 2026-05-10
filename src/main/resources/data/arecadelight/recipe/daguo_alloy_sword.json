@@ -1,0 +1,19 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    "X",
+                    "X",
+                    "#"
+                ],
+    "key":  {
+                "X":  {
+                          "item":  "arecadelight:daguo_alloy_ingot"
+                      },
+                "#":  {
+                          "item":  "arecadelight:binlang_log"
+                      }
+            },
+    "result":  {
+                   "id":  "arecadelight:daguo_alloy_sword"
+               }
+}

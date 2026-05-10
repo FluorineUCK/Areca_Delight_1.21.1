@@ -1,0 +1,17 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    { "item": "arecadelight:mixed_ancient_debris" },
+    { "item": "arecadelight:mixed_ancient_debris" },
+    { "item": "arecadelight:mixed_ancient_debris" },
+    { "item": "arecadelight:mixed_ancient_debris" },
+    { "item": "arecadelight:sculk_powder" },
+    { "item": "arecadelight:sculk_powder" },
+    { "item": "arecadelight:sculk_powder" },
+    { "item": "arecadelight:sculk_powder" },
+    { "item": "arecadelight:ancient_essence_ingot" }
+  ],
+  "results": [
+    { "item": "minecraft:sculk_catalyst" }
+  ]
+}

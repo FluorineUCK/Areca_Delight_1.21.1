@@ -1,0 +1,25 @@
+{
+    "type":  "minecraft:crafting_shapeless",
+    "ingredients":  [
+                        {
+                            "item":  "minecraft:bowl"
+                        },
+                        {
+                            "item":  "arecadelight:qing_binlang"
+                        },
+                        {
+                            "item":  "arecadelight:qing_binlang"
+                        },
+                        [
+                            {
+                                "item":  "minecraft:bone_meal"
+                            },
+                            {
+                                "item":  "arecadelight:shihui_fen"
+                            }
+                        ]
+                    ],
+    "result":  {
+                   "id":  "arecadelight:qingguo_salad"
+               }
+}

@@ -1,0 +1,6 @@
+{
+  "type": "create:crushing",
+  "ingredients": [ { "item": "arecadelight:ancient_daguo" } ],
+  "results": [ { "item": "arecadelight:ancient_binlang_zha" } ],
+  "processingTime": 150
+}

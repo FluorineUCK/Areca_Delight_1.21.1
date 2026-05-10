@@ -1,0 +1,17 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    { "item": "arecadelight:ancient_daguo" },
+    { "item": "arecadelight:ancient_daguo" },
+    { "item": "arecadelight:binlang_shuye" },
+    { "item": "minecraft:gunpowder" },
+    { "item": "minecraft:gunpowder" },
+    { "item": "minecraft:gunpowder" },
+    { "item": "minecraft:bone_meal" },
+    { "item": "minecraft:bone_meal" },
+    { "item": "minecraft:bone_meal" }
+  ],
+  "results": [
+    { "item": "arecadelight:ancient_popping_bead_daguo" , "count": 3}
+  ]
+}

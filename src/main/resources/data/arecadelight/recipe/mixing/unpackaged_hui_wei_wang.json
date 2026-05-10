@@ -1,0 +1,11 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    { "item": "arecadelight:crude_ancient_binlang" }, { "item": "arecadelight:crude_ancient_binlang" }, { "item": "arecadelight:crude_ancient_binlang" }, { "item": "arecadelight:crude_ancient_binlang" },
+    { "item": "arecadelight:compressed_ancient_binlang" },
+    { "item": "arecadelight:sculk_powder" }, { "item": "arecadelight:sculk_powder" },
+    { "item": "arecadelight:shihui_fen" }, { "item": "arecadelight:shihui_fen" },
+    { "fluid": "arecadelight:binlang_oil", "amount": 250 }
+  ],
+  "results": [ { "item": "arecadelight:unpacked_reweiwang" } ]
+}

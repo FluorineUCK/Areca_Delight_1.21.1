@@ -1,0 +1,14 @@
+{
+  "type": "create:smoking",
+  "ingredients": [
+    {
+      "item": "arecadelight:binlang_dough"
+    }
+  ],
+  "results": [
+    {
+      "item": "arecadelight:binlang_bread"
+    }
+  ],
+  "processingTime": 200
+}

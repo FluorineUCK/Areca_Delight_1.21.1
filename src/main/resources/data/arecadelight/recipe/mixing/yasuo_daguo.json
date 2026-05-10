@@ -1,0 +1,17 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    { "item": "arecadelight:daguo" },
+    { "item": "arecadelight:daguo" },
+    { "item": "arecadelight:daguo" },
+    { "item": "arecadelight:daguo" },
+    { "item": "arecadelight:daguo" },
+    { "item": "arecadelight:daguo" },
+    { "item": "arecadelight:daguo" },
+    { "item": "arecadelight:daguo" },
+    { "item": "arecadelight:daguo" }
+  ],
+  "results": [
+    { "item": "arecadelight:yasuo_daguo" }
+  ]
+}

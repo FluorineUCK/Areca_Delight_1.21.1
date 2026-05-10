@@ -1,0 +1,9 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [{ "item": "arecadelight:qing_binlang" }],
+  "tool": { "tag": "farmersdelight:tools/knives" },
+  "result": [
+    { "item": "minecraft:sugar", "count": 1, "chance": 0.5 },
+    { "item": "minecraft:sugar", "count": 1, "chance": 0.25 }
+  ]
+}

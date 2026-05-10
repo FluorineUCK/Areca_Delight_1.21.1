@@ -1,0 +1,5 @@
+{
+  "type": "create:milling",
+  "ingredients": [ { "item": "minecraft:sculk" } ],
+  "results": [ { "item": "arecadelight:sculk_powder" } ]
+}

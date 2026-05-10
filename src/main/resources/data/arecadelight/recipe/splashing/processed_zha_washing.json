@@ -1,0 +1,16 @@
+{
+  "type": "create:splashing",
+  "ingredients": [{ "item": "arecadelight:processed_binlang_zha" }],
+  "results": [
+    { "item": "minecraft:clay_ball", "chance": 0.4 },
+    { "item": "minecraft:flint", "chance": 0.2 },
+    { "item": "minecraft:iron_nugget", "chance": 0.1 },
+    { "item": "minecraft:gold_nugget", "chance": 0.1 },
+    { "item": "create:copper_nugget", "chance": 0.2 },
+    { "item": "minecraft:redstone", "chance": 0.1 },
+    { "item": "minecraft:lapis_lazuli", "chance": 0.1 },
+    { "item": "create:zinc_nugget", "chance": 0.15 },
+    { "item": "arecadelight:daguo_alloy_nugget", "chance": 0.005 }
+  ],
+  "processingTime": 200
+}

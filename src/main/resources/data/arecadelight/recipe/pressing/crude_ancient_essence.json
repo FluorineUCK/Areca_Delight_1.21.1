@@ -1,0 +1,14 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    { "item": "arecadelight:compressed_ancient_zha" },
+    { "item": "arecadelight:compressed_ancient_zha" },
+    { "item": "arecadelight:compressed_ancient_zha" },
+    { "item": "arecadelight:compressed_ancient_zha" }
+  ],
+  "results": [
+    {
+      "item": "arecadelight:crude_ancient_essence"
+    }
+  ]
+}

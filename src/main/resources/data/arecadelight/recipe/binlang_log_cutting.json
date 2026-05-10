@@ -1,0 +1,6 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [{ "item": "arecadelight:binlang_log" }],
+  "tool": { "tag": "forge:tools/axes" },
+  "result": [{ "item": "minecraft:oak_planks", "count": 2 }]
+}

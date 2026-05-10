@@ -1,0 +1,22 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    "CCC",
+                    "CCC",
+                    "SMS"
+                ],
+    "key":  {
+                "C":  {
+                          "item":  "arecadelight:cuzhi_daguo"
+                      },
+                "S":  {
+                          "item":  "minecraft:sugar"
+                      },
+                "M":  {
+                          "item":  "minecraft:milk_bucket"
+                      }
+            },
+    "result":  {
+                   "id":  "arecadelight:unpacked_jingpin_daguo"
+               }
+}

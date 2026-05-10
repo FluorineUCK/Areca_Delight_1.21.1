@@ -1,0 +1,20 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    "DDD",
+                    "DOD",
+                    "DDD"
+                ],
+    "key":  {
+                "D":  {
+                          "item":  "arecadelight:daguo"
+                      },
+                "O":  {
+                          "item":  "arecadelight:binlang_oil_bucket"
+                      }
+            },
+    "result":  {
+                   "count":  8,
+                   "id":  "arecadelight:cuzhi_daguo"
+               }
+}

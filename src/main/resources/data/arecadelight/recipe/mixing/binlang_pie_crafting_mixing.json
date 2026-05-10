@@ -1,0 +1,18 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    { "item": "arecadelight:yasuo_daguo" },
+    { "item": "arecadelight:yasuo_daguo" },
+    { "tag": "forge:milk" },
+    { "item": "arecadelight:binlang_dough" },
+    { "item": "arecadelight:binlang_dough" },
+    { "item": "minecraft:carrot" },
+    { "item": "minecraft:carrot" },
+    { "tag": "forge:eggs" },
+    { "item": "minecraft:bowl" }
+  ],
+  "results": [
+    { "item": "arecadelight:binlang_pie" }
+  ],
+  "heatRequirement": "heated"
+}

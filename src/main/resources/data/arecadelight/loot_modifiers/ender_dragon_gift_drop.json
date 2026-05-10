@@ -1,0 +1,19 @@
+{
+  "type": "arecadelight:add_item",
+  "conditions": [
+    {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+        "type": "minecraft:ender_dragon"
+      }
+    },
+    {
+      "condition": "minecraft:killed_by_player"
+    }
+  ],
+  "item": {
+    "id": "arecadelight:gift_hecheng_10000",
+    "Count": 1
+  }
+}

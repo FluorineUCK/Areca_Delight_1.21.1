@@ -1,0 +1,22 @@
+{
+    "type":  "farmersdelight:cooking",
+    "ingredients":  [
+                        {
+                            "tag":  "forge:milk"
+                        },
+                        {
+                            "item":  "arecadelight:binlang_powder"
+                        },
+                        {
+                            "item":  "minecraft:cocoa_beans"
+                        }
+                    ],
+    "result":  {
+                   "id":  "arecadelight:bin_americano"
+               },
+    "container":  {
+                      "item":  "minecraft:glass_bottle"
+                  },
+    "experience":  0.2,
+    "cookingtime":  200
+}

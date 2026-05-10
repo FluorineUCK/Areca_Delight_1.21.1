@@ -1,0 +1,19 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    "SX",
+                    "XS"
+                ],
+    "key":  {
+                "S":  {
+                          "item":  "arecadelight:shihui_fen"
+                      },
+                "X":  {
+                          "item":  "arecadelight:sculk_powder"
+                      }
+            },
+    "result":  {
+                   "count":  4,
+                   "id":  "arecadelight:mixed_ancient_debris"
+               }
+}

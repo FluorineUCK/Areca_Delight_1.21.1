@@ -1,0 +1,12 @@
+{
+  "type": "create:crushing",
+  "ingredients": [{ "item": "arecadelight:sanzhuang_hecheng_tianxia" }],
+  "results": [
+    { "item": "arecadelight:binlang_zha" },
+    { "item": "arecadelight:binlang_zha", "chance": 0.6 },
+    { "item": "minecraft:gold_nugget", "chance": 0.2 },
+    { "item": "minecraft:iron_nugget", "chance": 0.2 },
+    { "item": "arecadelight:packaging_paper", "chance": 0.05 }
+  ],
+  "processingTime": 250
+}

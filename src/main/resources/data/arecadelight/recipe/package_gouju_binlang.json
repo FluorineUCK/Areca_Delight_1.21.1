@@ -1,0 +1,20 @@
+{
+    "type":  "minecraft:crafting_shapeless",
+    "ingredients":  [
+                        {
+                            "item":  "arecadelight:unpacked_gouju_binlang"
+                        },
+                        {
+                            "item":  "arecadelight:packaging_paper"
+                        },
+                        {
+                            "item":  "arecadelight:packaging_paper"
+                        },
+                        {
+                            "item":  "arecadelight:packaging_paper"
+                        }
+                    ],
+    "result":  {
+                   "id":  "arecadelight:gouju_binlang"
+               }
+}

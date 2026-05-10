@@ -1,0 +1,9 @@
+{
+  "type": "create:crushing",
+  "ingredients": [ { "item": "arecadelight:ancient_binlang" } ],
+  "results": [
+    { "item": "arecadelight:ancient_binlang_zha", "chance": 0.8 },
+    { "item": "arecadelight:ancient_binlang_zha", "chance": 0.8 }
+  ],
+  "processingTime": 150
+}

@@ -1,0 +1,31 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": { "item": "arecadelight:binlang_bread" },
+  "transitionalItem": { "item": "arecadelight:binlang_bread" },
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [ { "item": "arecadelight:binlang_bread" }, [ { "item": "farmersdelight:cabbage" }, { "item": "farmersdelight:cabbage_leaf" } ] ],
+      "results": [ { "item": "arecadelight:binlang_bread" } ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [ { "item": "arecadelight:binlang_bread" }, { "item": "arecadelight:binlang_fried_egg" } ],
+      "results": [ { "item": "arecadelight:binlang_bread" } ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [ { "item": "arecadelight:binlang_bread" }, [ { "item": "farmersdelight:cabbage" }, { "item": "farmersdelight:cabbage_leaf" } ] ],
+      "results": [ { "item": "arecadelight:binlang_bread" } ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [ { "item": "arecadelight:binlang_bread" }, { "item": "arecadelight:binlang_bread" } ],
+      "results": [ { "item": "arecadelight:binlang_bread" } ]
+    }
+  ],
+  "results": [
+    { "item": "arecadelight:binlang_sandwich", "count": 2 }
+  ],
+  "loops": 1
+}

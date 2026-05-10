@@ -1,0 +1,8 @@
+{
+  "type": "create:deploying",
+  "ingredients": [
+    { "item": "arecadelight:unpacked_hecheng_tianxia" },
+    { "item": "arecadelight:packaging_paper" }
+  ],
+  "results": [{ "item": "arecadelight:hecheng_tianxia" }]
+}

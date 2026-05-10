@@ -1,0 +1,23 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    "OAO",
+                    "OBO",
+                    "OOO"
+                ],
+    "key":  {
+                "O":  {
+                          "item":  "minecraft:sculk"
+                      },
+                "A":  {
+                          "item":  "arecadelight:ancient_essence_ingot"
+                      },
+                "B":  {
+                          "item":  "arecadelight:ancient_essence_upgrade_smithing_template"
+                      }
+            },
+    "result":  {
+                   "count":  2,
+                   "id":  "arecadelight:ancient_essence_upgrade_smithing_template"
+               }
+}

@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "stage=0": { "model": "arecadelight:block/binlang_shumiao" },
+    "stage=1": { "model": "arecadelight:block/binlang_shumiao" },
+    "stage=2": { "model": "arecadelight:block/binlang_shumiao" },
+    "stage=3": { "model": "arecadelight:block/binlang_shumiao" }
+  }
+}

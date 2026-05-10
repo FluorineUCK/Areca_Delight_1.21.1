@@ -1,0 +1,15 @@
+{
+  "type": "create:cutting",
+  "ingredients": [
+    {
+      "item": "arecadelight:ancient_binlang"
+    }
+  ],
+  "results": [
+    {
+      "item": "arecadelight:ancient_binlang_zha",
+      "count": 2
+    }
+  ],
+  "processingTime": 100
+}

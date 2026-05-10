@@ -1,0 +1,24 @@
+{
+  "display": {
+    "icon": {
+      "item": "arecadelight:sanzhuang_5000"
+    },
+    "title": {
+      "text": "至尊天下",
+      "color": "dark_purple"
+    },
+    "description": {
+      "text": "天上天下，唯我独尊",
+      "color": "gold"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "impossible": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

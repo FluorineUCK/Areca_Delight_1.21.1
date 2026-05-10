@@ -1,0 +1,16 @@
+{
+    "type":  "farmersdelight:cooking",
+    "ingredients":  [
+                        {
+                            "tag":  "forge:milk"
+                        },
+                        {
+                            "item":  "arecadelight:binlang_bread"
+                        }
+                    ],
+    "result":  {
+                   "id":  "arecadelight:cream_binlang_bread"
+               },
+    "experience":  0.2,
+    "cookingtime":  200
+}

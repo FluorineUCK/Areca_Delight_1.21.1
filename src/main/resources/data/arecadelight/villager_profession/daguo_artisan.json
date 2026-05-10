@@ -1,0 +1,7 @@
+{
+  "id": "arecadelight:daguo_artisan",
+  "work_station": "arecadelight:daguo_artisan_poi",
+  "requested_items": [],
+  "secondary_job_sites": [],
+  "work_sound": "minecraft:entity.villager.work_toolsmith"
+}

@@ -1,0 +1,14 @@
+{
+  "type": "create:smelting",
+  "ingredients": [
+    {
+      "item": "arecadelight:binlang_log"
+    }
+  ],
+  "results": [
+    {
+      "item": "minecraft:charcoal"
+    }
+  ],
+  "processingTime": 200
+}

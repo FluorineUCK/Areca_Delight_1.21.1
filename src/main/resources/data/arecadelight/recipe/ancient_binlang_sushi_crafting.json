@@ -1,0 +1,28 @@
+{
+    "type":  "minecraft:crafting_shapeless",
+    "ingredients":  [
+                        {
+                            "item":  "farmersdelight:cooked_rice"
+                        },
+                        [
+                            {
+                                "item":  "arecadelight:ancient_binlang"
+                            },
+                            {
+                                "item":  "arecadelight:crude_ancient_binlang"
+                            }
+                        ],
+                        [
+                            {
+                                "item":  "arecadelight:ancient_binlang"
+                            },
+                            {
+                                "item":  "arecadelight:crude_ancient_binlang"
+                            }
+                        ]
+                    ],
+    "result":  {
+                   "count":  2,
+                   "id":  "arecadelight:ancient_binlang_sushi"
+               }
+}

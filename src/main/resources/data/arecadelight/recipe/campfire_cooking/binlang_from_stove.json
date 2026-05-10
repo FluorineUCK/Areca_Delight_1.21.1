@@ -1,0 +1,11 @@
+{
+    "type":  "farmersdelight:stove_cooking",
+    "ingredient":  {
+                       "item":  "arecadelight:qing_binlang"
+                   },
+    "result":  {
+                   "id":  "arecadelight:binlang"
+               },
+    "experience":  0.35,
+    "cookingtime":  200
+}

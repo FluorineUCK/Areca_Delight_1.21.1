@@ -1,0 +1,29 @@
+{
+    "type":  "farmersdelight:cooking",
+    "ingredients":  [
+                        [
+                            {
+                                "item":  "arecadelight:daguo"
+                            },
+                            {
+                                "item":  "arecadelight:cuzhi_daguo"
+                            }
+                        ],
+                        {
+                            "tag":  "forge:salad_ingredients/cabbage"
+                        },
+                        [
+                            {
+                                "tag":  "forge:crops/carrot"
+                            },
+                            {
+                                "tag":  "forge:crops/onion"
+                            }
+                        ]
+                    ],
+    "result":  {
+                   "id":  "arecadelight:binlang_veggie_roll"
+               },
+    "experience":  0.2,
+    "cookingtime":  200
+}

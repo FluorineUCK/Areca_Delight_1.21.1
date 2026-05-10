@@ -1,0 +1,17 @@
+{
+  "type": "create:crushing",
+  "ingredients": [{ "item": "arecadelight:sanzhuang_200" }],
+  "results": [
+    { "item": "arecadelight:binlang_zha" },
+    { "item": "arecadelight:binlang_zha", "chance": 0.8 },
+    { "item": "minecraft:gold_ingot", "chance": 0.15 },
+    { "item": "create:zinc_nugget", "chance": 0.2 },
+    { "item": "minecraft:ghast_tear", "chance": 0.001 },
+    { "item": "arecadelight:daguo_alloy_nugget", "chance": 0.01 }
+  ],
+  "processingTime": 300
+}
+
+
+
+

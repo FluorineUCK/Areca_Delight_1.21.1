@@ -1,0 +1,21 @@
+{
+    "type":  "minecraft:crafting_shapeless",
+    "ingredients":  [
+                        {
+                            "item":  "arecadelight:binlang_powder"
+                        },
+                        {
+                            "item":  "arecadelight:binlang_powder"
+                        },
+                        {
+                            "item":  "arecadelight:binlang_powder"
+                        },
+                        {
+                            "item":  "minecraft:water_bucket"
+                        }
+                    ],
+    "result":  {
+                   "count":  3,
+                   "id":  "arecadelight:binlang_dough"
+               }
+}

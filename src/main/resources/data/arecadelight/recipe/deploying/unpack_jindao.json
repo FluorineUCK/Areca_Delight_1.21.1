@@ -1,0 +1,11 @@
+{
+  "type": "create:deploying",
+  "ingredients": [
+    { "item": "arecadelight:jindao" },
+    { "tag": "minecraft:axes" }
+  ],
+  "results": [
+    { "item": "arecadelight:sanzhuang_jindao", "count": 6 }
+  ],
+  "keepHeldItem": true
+}

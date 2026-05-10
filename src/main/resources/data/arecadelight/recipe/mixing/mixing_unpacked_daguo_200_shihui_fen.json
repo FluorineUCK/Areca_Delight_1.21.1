@@ -1,0 +1,22 @@
+{
+  "type": "create:mixing",
+  "heatRequirement": "heated",
+  "ingredients": [
+    { "item": "arecadelight:sanzhuang_jindao" },
+    { "item": "arecadelight:sanzhuang_jindao" },
+    { "item": "arecadelight:sanzhuang_jindao" },
+    { "item": "arecadelight:sanzhuang_jindao" },
+    { "item": "arecadelight:sanzhuang_jindao" },
+    { "item": "arecadelight:sanzhuang_jindao" },
+    { "item": "arecadelight:shihui_fen" },
+    { "item": "arecadelight:shihui_fen" },
+    { "item": "arecadelight:shihui_fen" },
+    { "item": "arecadelight:shihui_fen" },
+    { "item": "arecadelight:shihui_fen" },
+    { "item": "arecadelight:shihui_fen" },
+    { "fluid": "arecadelight:binlang_oil", "amount": 250 }
+  ],
+  "results": [
+    { "item": "arecadelight:unpacked_daguo_200" }
+  ]
+}

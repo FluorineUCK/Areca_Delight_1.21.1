@@ -1,0 +1,34 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    "GLS",
+                    "RRR",
+                    "BBB"
+                ],
+    "key":  {
+                "G":  {
+                          "item":  "arecadelight:ancient_daguo"
+                      },
+                "L":  {
+                          "item":  "arecadelight:binlang_shuye"
+                      },
+                "S":  {
+                          "item":  "minecraft:sugar"
+                      },
+                "R":  {
+                          "item":  "minecraft:rotten_flesh"
+                      },
+                "B":  [
+                          {
+                              "item":  "minecraft:bone_meal"
+                          },
+                          {
+                              "item":  "arecadelight:shihui_fen"
+                          }
+                      ]
+            },
+    "result":  {
+                   "count":  2,
+                   "id":  "arecadelight:ancient_sugar_coated_daguo"
+               }
+}

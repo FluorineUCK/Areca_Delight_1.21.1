@@ -1,0 +1,25 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    "CCC",
+                    "HYH",
+                    "SSS"
+                ],
+    "key":  {
+                "C":  {
+                          "item":  "arecadelight:crude_ancient_binlang"
+                      },
+                "H":  {
+                          "item":  "arecadelight:mixed_ancient_debris"
+                      },
+                "Y":  {
+                          "item":  "arecadelight:compressed_ancient_binlang"
+                      },
+                "S":  {
+                          "item":  "arecadelight:sculk_powder"
+                      }
+            },
+    "result":  {
+                   "id":  "arecadelight:unpacked_smoke"
+               }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "arecadelight:ancient_daguo_drop",
+  "conditions": [
+    {
+      "condition": "minecraft:inverted",
+      "term": {
+        "condition": "minecraft:match_tool",
+        "predicate": {
+          "enchantments": [
+            {
+              "enchantment": "minecraft:silk_touch",
+              "levels": { "min": 1 }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "item": "arecadelight:ancient_daguo_sapling",
+  "chance": 1.0
+}

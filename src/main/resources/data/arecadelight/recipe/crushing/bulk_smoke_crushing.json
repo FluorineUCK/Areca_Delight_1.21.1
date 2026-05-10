@@ -1,0 +1,13 @@
+{
+  "type": "create:crushing",
+  "ingredients": [ { "item": "arecadelight:bulk_smoke" } ],
+  "results": [
+    { "item": "arecadelight:ancient_binlang_zha" },
+    { "item": "arecadelight:ancient_binlang_zha", "chance": 0.45 },
+    { "item": "create:zinc_nugget", "count": 2, "chance": 0.5 },
+    { "item": "minecraft:iron_nugget", "count": 2, "chance": 0.4 },
+    { "item": "minecraft:emerald", "chance": 0.1 },
+    { "item": "arecadelight:mixed_ancient_debris", "chance": 0.4 }
+  ],
+  "processingTime": 350
+}

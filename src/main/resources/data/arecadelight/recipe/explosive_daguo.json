@@ -1,0 +1,26 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    "GGL",
+                    "PPP",
+                    "BBB"
+                ],
+    "key":  {
+                "G":  {
+                          "item":  "arecadelight:qing_binlang"
+                      },
+                "L":  {
+                          "item":  "arecadelight:binlang_shuye"
+                      },
+                "P":  {
+                          "item":  "minecraft:gunpowder"
+                      },
+                "B":  {
+                          "item":  "minecraft:bone_meal"
+                      }
+            },
+    "result":  {
+                   "count":  3,
+                   "id":  "arecadelight:explosive_daguo"
+               }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "create:deploying",
+  "ingredients": [
+    { "item": "minecraft:stick" },
+    [
+      { "item": "arecadelight:ancient_binlang" },
+      { "item": "arecadelight:crude_ancient_binlang" }
+    ]
+  ],
+  "results": [
+    { "item": "arecadelight:ancient_binlang_skewer" }
+  ]
+}

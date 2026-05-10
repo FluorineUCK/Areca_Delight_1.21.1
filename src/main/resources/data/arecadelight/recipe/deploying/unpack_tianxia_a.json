@@ -1,0 +1,11 @@
+{
+  "type": "create:deploying",
+  "ingredients": [
+    { "item": "arecadelight:pack_yuangu_hecheng_tianxia_a" },
+    { "tag": "minecraft:axes" }
+  ],
+  "results": [
+    { "item": "arecadelight:bulk_yuangu_hecheng_tianxia_a", "count": 8 }
+  ],
+  "keepHeldItem": true
+}

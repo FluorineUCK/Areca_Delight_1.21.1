@@ -1,0 +1,14 @@
+{
+  "type": "create:smelting",
+  "ingredients": [
+    {
+      "item": "arecadelight:crude_ancient_essence"
+    }
+  ],
+  "results": [
+    {
+      "item": "arecadelight:ancient_essence"
+    }
+  ],
+  "processingTime": 200
+}
