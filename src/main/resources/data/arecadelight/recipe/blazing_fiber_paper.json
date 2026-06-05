@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PPP",
+    "PBP",
+    "PPP"
+  ],
+  "key": {
+    "P": { "item": "arecadelight:packaging_paper" },
+    "B": { "item": "arecadelight:nether_blazing_bucket" }
+  },
+  "result": {
+    "id": "arecadelight:blazing_fiber_paper",
+    "count": 8
+  }
+}

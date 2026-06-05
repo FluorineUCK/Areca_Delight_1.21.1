@@ -1,0 +1,53 @@
+{
+  "parent": "minecraft:block/block",
+  "elements": [
+    {
+      "faces": {
+        "down": {
+          "texture": "#side",
+          "uv": [
+            1.5,
+            0.0,
+            14.5,
+            16.0
+          ]
+        },
+        "east": {
+          "texture": "#side"
+        },
+        "north": {
+          "texture": "#side"
+        },
+        "south": {
+          "texture": "#side"
+        },
+        "up": {
+          "texture": "#side",
+          "uv": [
+            1.5,
+            0.0,
+            14.5,
+            16.0
+          ]
+        },
+        "west": {
+          "texture": "#side"
+        }
+      },
+      "from": [
+        1.5,
+        0,
+        1.5
+      ],
+      "to": [
+        14.5,
+        16,
+        14.5
+      ]
+    }
+  ],
+  "textures": {
+    "particle": "arecadelight:block/binlang_log_bottom",
+    "side": "arecadelight:block/binlang_log_bottom"
+  }
+}

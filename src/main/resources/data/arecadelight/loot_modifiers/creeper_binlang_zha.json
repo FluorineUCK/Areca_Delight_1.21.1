@@ -1,0 +1,23 @@
+{
+  "type": "arecadelight:add_item",
+  "conditions": [
+    {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+        "type": "minecraft:creeper"
+      }
+    },
+    {
+      "condition": "minecraft:killed_by_player"
+    },
+    {
+      "condition": "minecraft:random_chance",
+      "chance": 0.6
+    }
+  ],
+  "item": {
+    "id": "arecadelight:binlang_zha",
+    "Count": 1
+  }
+}

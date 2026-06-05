@@ -1,0 +1,8 @@
+{
+  "type": "create:deploying",
+  "ingredients": [
+    { "item": "arecadelight:unpacked_jindao" },
+    { "item": "arecadelight:packaging_paper" }
+  ],
+  "results": [{ "id": "arecadelight:jindao" }]
+}

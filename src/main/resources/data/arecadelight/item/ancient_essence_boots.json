@@ -1,0 +1,4 @@
+{
+  "minecraft:enchantable": {"value": 20},
+  "minecraft:fire_resistant": true
+}

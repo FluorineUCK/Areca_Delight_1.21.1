@@ -1,0 +1,25 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    "###",
+                    "#X#",
+                    "###"
+                ],
+    "key":  {
+                "#":  {
+                          "item":  "arecadelight:ancient_binlang_zha"
+                      },
+                "X":  [
+                          {
+                              "item":  "minecraft:bone_meal"
+                          },
+                          {
+                              "item":  "arecadelight:shihui_fen"
+                          }
+                      ]
+            },
+    "result":  {
+                   "count":  8,
+                   "id":  "arecadelight:processed_ancient_binlang_zha"
+               }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "arecadelight:roasted_nether_fruit"
+    }
+  ],
+  "result": {
+    "id": "arecadelight:nether_binlang",
+    "count": 1
+  }
+}

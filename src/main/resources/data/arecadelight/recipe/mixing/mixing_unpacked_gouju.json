@@ -1,0 +1,18 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    { "item": "arecadelight:cuzhi_daguo" },
+    { "item": "arecadelight:cuzhi_daguo" },
+    { "item": "arecadelight:cuzhi_daguo" },
+    { "item": "arecadelight:cuzhi_daguo" },
+    { "item": "minecraft:sweet_berries" },
+    { "item": "minecraft:sweet_berries" },
+    { "item": "arecadelight:shihui_fen" },
+    { "item": "arecadelight:shihui_fen" },
+    { "item": "arecadelight:shihui_fen" },
+    { "type": "neoforge:single", "amount": 250, "fluid": "minecraft:water" }
+  ],
+  "results": [
+    { "id": "arecadelight:unpacked_gouju_binlang" }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "type": "create:smoking",
+  "ingredients": [ { "item": "arecadelight:ancient_daguo" } ],
+  "results": [ { "id": "arecadelight:antique_binlang" } ]
+}

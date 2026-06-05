@@ -1,0 +1,12 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    { "item": "arecadelight:blazing_powder", "count": 2 },
+    { "item": "arecadelight:crude_nether_binlang", "count": 3 },
+    { "item": "minecraft:nether_wart", "count": 1 },
+    { "item": "minecraft:shroomlight", "count": 1 },
+    { "fluid": "arecadelight:nether_blazing_fluid", "amount": 250 }
+  ],
+  "results": [ { "id": "arecadelight:unwrapped_lianghuang" } ],
+  "heatRequirement": "heated"
+}

@@ -1,0 +1,8 @@
+{
+  "type": "create:deploying",
+  "ingredients": [
+    { "item": "arecadelight:unpacked_jingpin_daguo" },
+    { "item": "arecadelight:packaging_paper" }
+  ],
+  "results": [{ "id": "arecadelight:jingpin_daguo" }]
+}

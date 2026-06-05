@@ -1,0 +1,6 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [{ "item": "arecadelight:qing_binlang" }],
+  "tool": { "tag": "forge:tools/axes" },
+  "result": [{ "id": "arecadelight:binlang_zha", "count": 1 , "chance": 0.8}]
+}

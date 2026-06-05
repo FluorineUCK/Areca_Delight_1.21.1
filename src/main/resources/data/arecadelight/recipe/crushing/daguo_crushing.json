@@ -1,0 +1,9 @@
+{
+  "type": "create:crushing",
+  "ingredients": [ { "item": "arecadelight:daguo" } ],
+  "results": [
+    { "id": "arecadelight:binlang_zha", "chance": 0.8 },
+    { "id": "arecadelight:binlang_zha", "chance": 0.8 }
+  ],
+  "processingTime": 150
+}

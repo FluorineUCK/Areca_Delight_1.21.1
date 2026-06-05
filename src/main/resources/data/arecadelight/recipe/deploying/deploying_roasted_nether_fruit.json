@@ -1,0 +1,19 @@
+{
+  "type": "create:deploying",
+  "ingredients": [
+    {
+      "item": "arecadelight:roasted_nether_fruit"
+    },
+    [
+      { "tag": "farmersdelight:tools/knives" },
+      { "tag": "minecraft:axes" }
+    ]
+  ],
+  "results": [
+    {
+      "id": "arecadelight:nether_binlang",
+      "count": 2
+    }
+  ],
+  "keepHeldItem": true
+}

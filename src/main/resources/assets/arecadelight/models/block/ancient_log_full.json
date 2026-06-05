@@ -1,0 +1,6 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "arecadelight:block/ancient_log_full"
+  }
+}

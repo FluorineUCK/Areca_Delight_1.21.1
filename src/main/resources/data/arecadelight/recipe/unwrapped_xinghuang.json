@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " A ",
+    "DBD",
+    "CCC"
+  ],
+  "key": {
+    "A": { "item": "arecadelight:sculk_powder" },
+    "B": { "item": "arecadelight:blazing_powder" },
+    "C": { "item": "arecadelight:crude_nether_binlang" },
+    "D": { "item": "minecraft:nether_wart" }
+  },
+  "result": { "id": "arecadelight:unwrapped_xinghuang" }
+}

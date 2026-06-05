@@ -1,0 +1,193 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "minecraft:bowl"
+  },
+  "results": [
+    {
+      "id": "arecadelight:binlang_platter",
+      "chance": 1.0
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "minecraft:bowl"
+        },
+        [
+          {
+            "item": "arecadelight:daguo"
+          },
+          {
+            "item": "arecadelight:cuzhi_daguo"
+          }
+        ]
+      ],
+      "results": [
+        {
+          "id": "minecraft:bowl"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "minecraft:bowl"
+        },
+        [
+          {
+            "item": "arecadelight:daguo"
+          },
+          {
+            "item": "arecadelight:cuzhi_daguo"
+          }
+        ]
+      ],
+      "results": [
+        {
+          "id": "minecraft:bowl"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "minecraft:bowl"
+        },
+        [
+          {
+            "item": "arecadelight:daguo"
+          },
+          {
+            "item": "arecadelight:cuzhi_daguo"
+          }
+        ]
+      ],
+      "results": [
+        {
+          "id": "minecraft:bowl"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "minecraft:bowl"
+        },
+        [
+          {
+            "item": "arecadelight:sanzhuang_jindao"
+          },
+          {
+            "item": "arecadelight:sanzhuang_gouju_binlang"
+          },
+          {
+            "item": "arecadelight:sanzhuang_jingpin_daguo"
+          },
+          {
+            "item": "arecadelight:sanzhuang_hecheng_tianxia"
+          }
+        ]
+      ],
+      "results": [
+        {
+          "id": "minecraft:bowl"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "minecraft:bowl"
+        },
+        [
+          {
+            "item": "arecadelight:sanzhuang_jindao"
+          },
+          {
+            "item": "arecadelight:sanzhuang_gouju_binlang"
+          },
+          {
+            "item": "arecadelight:sanzhuang_jingpin_daguo"
+          },
+          {
+            "item": "arecadelight:sanzhuang_hecheng_tianxia"
+          }
+        ]
+      ],
+      "results": [
+        {
+          "id": "minecraft:bowl"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "minecraft:bowl"
+        },
+        [
+          {
+            "item": "arecadelight:sanzhuang_jindao"
+          },
+          {
+            "item": "arecadelight:sanzhuang_gouju_binlang"
+          },
+          {
+            "item": "arecadelight:sanzhuang_jingpin_daguo"
+          },
+          {
+            "item": "arecadelight:sanzhuang_hecheng_tianxia"
+          }
+        ]
+      ],
+      "results": [
+        {
+          "id": "minecraft:bowl"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "minecraft:bowl"
+        },
+        {
+          "item": "arecadelight:binlang_shuye"
+        }
+      ],
+      "results": [
+        {
+          "id": "minecraft:bowl"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "minecraft:bowl"
+        },
+        {
+          "item": "arecadelight:binlang_shuye"
+        }
+      ],
+      "results": [
+        {
+          "id": "minecraft:bowl"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "minecraft:bowl"
+  }
+}

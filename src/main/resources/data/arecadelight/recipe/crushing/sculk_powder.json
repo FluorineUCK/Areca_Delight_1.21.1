@@ -1,0 +1,9 @@
+{
+  "type": "create:crushing",
+  "ingredients": [ { "item": "minecraft:sculk" } ],
+  "results": [
+    { "id": "arecadelight:sculk_powder" },
+    { "id": "arecadelight:sculk_powder", "chance": 0.6 }
+  ],
+  "processingTime": 150
+}

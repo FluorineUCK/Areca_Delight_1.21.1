@@ -1,0 +1,18 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    { "item": "arecadelight:blazing_powder" },
+    { "item": "arecadelight:blazing_powder" },
+    { "item": "arecadelight:blazing_powder" },
+    { "item": "arecadelight:blazing_powder" },
+    { "item": "arecadelight:nether_essence" },
+    { "item": "arecadelight:nether_essence" },
+    { "item": "arecadelight:nether_essence" },
+    { "item": "arecadelight:nether_essence" },
+    { "item": "arecadelight:ancient_essence_ingot" }
+  ],
+  "results": [
+    { "id": "arecadelight:nether_mixed_clump" }
+  ],
+  "heatRequirement": "superheated"
+}

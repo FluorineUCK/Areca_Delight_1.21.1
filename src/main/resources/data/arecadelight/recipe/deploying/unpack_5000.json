@@ -1,0 +1,11 @@
+{
+  "type": "create:deploying",
+  "ingredients": [
+    { "item": "arecadelight:daguo_5000_bag" },
+    { "tag": "minecraft:axes" }
+  ],
+  "results": [
+    { "id": "arecadelight:sanzhuang_5000", "count": 8 }
+  ],
+  "keepHeldItem": true
+}

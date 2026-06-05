@@ -1,0 +1,12 @@
+{
+    "type":  "minecraft:crafting_shapeless",
+    "ingredients":  [
+                        {
+                            "item":  "arecadelight:yasuo_daguo"
+                        }
+                    ],
+    "result":  {
+                   "count":  9,
+                   "id":  "arecadelight:daguo"
+               }
+}

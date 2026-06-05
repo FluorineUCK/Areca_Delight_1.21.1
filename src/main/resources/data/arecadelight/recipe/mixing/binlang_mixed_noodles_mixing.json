@@ -1,0 +1,13 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    [ { "item": "arecadelight:daguo" }, { "item": "arecadelight:cuzhi_daguo" } ],
+    [ { "item": "arecadelight:daguo" }, { "item": "arecadelight:cuzhi_daguo" } ],
+    { "item": "arecadelight:raw_binlang_pasta" },
+    [ { "item": "farmersdelight:onion" }, { "item": "farmersdelight:cabbage" }, { "item": "farmersdelight:cabbage_leaf" }, { "item": "minecraft:carrot" } ],
+    [ { "item": "farmersdelight:onion" }, { "item": "farmersdelight:cabbage" }, { "item": "farmersdelight:cabbage_leaf" }, { "item": "minecraft:carrot" } ],
+    { "item": "minecraft:bowl" }
+  ],
+  "results": [ { "id": "arecadelight:binlang_mixed_noodles" } ],
+  "heatRequirement": "heated"
+}

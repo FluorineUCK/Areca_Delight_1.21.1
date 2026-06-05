@@ -1,0 +1,5 @@
+{
+  "type": "create:pressing",
+  "ingredients": [ { "item": "arecadelight:nether_binlang_zha" } ],
+  "results": [ { "id": "arecadelight:processed_nether_binlang_zha" } ]
+}

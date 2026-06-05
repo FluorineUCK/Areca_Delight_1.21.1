@@ -1,0 +1,19 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    "A",
+                    "S",
+                    "S"
+                ],
+    "key":  {
+                "A":  {
+                          "item":  "arecadelight:daguo_alloy_ingot"
+                      },
+                "S":  {
+                          "item":  "arecadelight:binlang_log"
+                      }
+            },
+    "result":  {
+                   "id":  "arecadelight:daguo_alloy_shovel"
+               }
+}

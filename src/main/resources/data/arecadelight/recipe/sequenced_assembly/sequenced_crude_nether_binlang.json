@@ -1,0 +1,66 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "arecadelight:nether_binlang"
+  },
+  "results": [
+    {
+      "id": "arecadelight:crude_nether_binlang",
+      "chance": 1.0
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "item": "arecadelight:nether_binlang"
+        },
+        {
+          "type": "neoforge:single",
+          "amount": 100,
+          "fluid": "arecadelight:binlang_oil"
+        }
+      ],
+      "results": [
+        {
+          "id": "arecadelight:nether_binlang"
+        }
+      ]
+    },
+    {
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "item": "arecadelight:nether_binlang"
+        },
+        {
+          "type": "neoforge:single",
+          "amount": 100,
+          "fluid": "arecadelight:nether_blazing_fluid"
+        }
+      ],
+      "results": [
+        {
+          "id": "arecadelight:nether_binlang"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "arecadelight:nether_binlang"
+        }
+      ],
+      "results": [
+        {
+          "id": "arecadelight:nether_binlang"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "arecadelight:nether_binlang"
+  }
+}

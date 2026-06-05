@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "stage=0": { "model": "arecadelight:block/nether_binlang_sapling" },
+    "stage=1": { "model": "arecadelight:block/nether_binlang_sapling" }
+  }
+}

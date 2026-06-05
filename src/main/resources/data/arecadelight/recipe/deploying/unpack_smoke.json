@@ -1,0 +1,11 @@
+{
+  "type": "create:deploying",
+  "ingredients": [
+    { "item": "arecadelight:pack_smoke" },
+    { "tag": "minecraft:axes" }
+  ],
+  "results": [
+    { "id": "arecadelight:bulk_smoke", "count": 6 }
+  ],
+  "keepHeldItem": true
+}

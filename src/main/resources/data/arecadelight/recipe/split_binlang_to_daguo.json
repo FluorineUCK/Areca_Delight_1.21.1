@@ -1,0 +1,18 @@
+{
+  "type": "create:item_application",
+  "ingredients": [
+    {
+      "item": "arecadelight:binlang"
+    },
+    {
+      "tag": "forge:tools/axes"
+    }
+  ],
+  "results": [
+    {
+      "id": "arecadelight:daguo",
+      "count": 2
+    }
+  ],
+  "keepHeldItem": true
+}

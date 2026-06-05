@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "OCO",
+    "ABA",
+    "OAO"
+  ],
+  "key": {
+    "O": { "item": "arecadelight:blazing_powder" },
+    "A": { "item": "arecadelight:nether_essence" },
+    "C": { "item": "minecraft:netherite_scrap" },
+    "B": { "item": "arecadelight:ancient_essence_ingot" }
+  },
+  "result": {
+    "id": "arecadelight:nether_mixed_clump",
+    "count": 1
+  }
+}

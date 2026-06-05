@@ -1,0 +1,15 @@
+{
+  "type": "farmersdelight:cooking",
+  "ingredients": [
+    { "item": "arecadelight:daguo" },
+    { "tag": "c:crops/cabbage" },
+    { "tag": "c:crops/carrot" },
+      { "tag": "c:crops/onion" }
+  ],
+  "result": {
+    "id": "arecadelight:binlang_veggie_roll",
+    "count": 1
+  },
+  "experience": 0.2,
+  "cookingtime": 200
+}

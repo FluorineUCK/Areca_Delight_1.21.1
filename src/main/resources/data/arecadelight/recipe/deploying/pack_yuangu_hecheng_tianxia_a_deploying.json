@@ -1,0 +1,10 @@
+{
+  "type": "create:deploying",
+  "ingredients": [
+    { "item": "arecadelight:unpacked_yuangu_hecheng_tianxia_a" },
+    { "item": "arecadelight:packaging_paper" }
+  ],
+  "results": [
+    { "id": "arecadelight:pack_yuangu_hecheng_tianxia_a" }
+  ]
+}

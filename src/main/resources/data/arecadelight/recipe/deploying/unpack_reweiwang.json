@@ -1,0 +1,11 @@
+{
+  "type": "create:deploying",
+  "ingredients": [
+    { "item": "arecadelight:pack_reweiwang" },
+    { "tag": "minecraft:axes" }
+  ],
+  "results": [
+    { "id": "arecadelight:bulk_reweiwang", "count": 6 }
+  ],
+  "keepHeldItem": true
+}

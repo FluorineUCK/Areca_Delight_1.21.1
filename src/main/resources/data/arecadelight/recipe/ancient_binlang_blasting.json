@@ -1,0 +1,5 @@
+{
+  "type": "create:blasting",
+  "ingredients": [ { "item": "arecadelight:ancient_daguo" } ],
+  "results": [ { "id": "arecadelight:ancient_binlang" } ]
+}

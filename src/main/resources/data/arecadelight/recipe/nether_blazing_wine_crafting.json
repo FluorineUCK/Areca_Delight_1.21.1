@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ABA",
+    "DDD",
+    "OEO"
+  ],
+  "key": {
+    "A": { "item": "minecraft:nether_wart" },
+    "B": { "item": "minecraft:lava_bucket" },
+    "D": { "item": "arecadelight:blazing_powder" },
+    "O": [
+      { "item": "minecraft:warped_fungus" },
+      { "item": "minecraft:crimson_fungus" }
+    ],
+    "E": { "item": "minecraft:bucket" }
+  },
+  "result": {
+    "id": "arecadelight:nether_blazing_bucket"
+  }
+}

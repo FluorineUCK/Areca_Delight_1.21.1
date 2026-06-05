@@ -1,0 +1,10 @@
+{
+  "type": "create:cutting",
+  "ingredients": [
+    { "item": "arecadelight:binlang" }
+  ],
+  "results": [
+    { "id": "arecadelight:daguo", "count": 2 }
+  ],
+  "processing_time": 100
+}

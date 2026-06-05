@@ -1,0 +1,26 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "arecadelight:bulk_qianjun"
+    }
+  ],
+  "results": [
+    {
+      "id": "arecadelight:nether_binlang_zha"
+    },
+    {
+      "id": "arecadelight:nether_essence",
+      "chance": 0.35
+    },
+    {
+      "id": "minecraft:gold_ingot",
+      "chance": 0.3
+    },
+    {
+      "id": "create:crushed_raw_iron",
+      "chance": 0.28
+    }
+  ],
+  "processingTime": 250
+}

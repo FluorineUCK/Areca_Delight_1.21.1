@@ -1,0 +1,39 @@
+{
+  "type": "create:mixing",
+  "heat_requirement": "superheated",
+  "ingredients": [
+    { "item": "arecadelight:sanzhuang_5000" },
+    { "item": "arecadelight:sanzhuang_5000" },
+    { "item": "arecadelight:sanzhuang_5000" },
+    { "item": "arecadelight:sanzhuang_5000" },
+    { "item": "arecadelight:sanzhuang_5000" },
+    { "item": "arecadelight:sanzhuang_5000" },
+    { "item": "arecadelight:sanzhuang_5000" },
+    { "item": "arecadelight:sanzhuang_5000" },
+    { "item": "minecraft:ghast_tear" },
+    { "item": "minecraft:ghast_tear" },
+    { "item": "minecraft:ghast_tear" },
+    { "item": "minecraft:ghast_tear" },
+    { "item": "arecadelight:shihui_fen" },
+    { "item": "arecadelight:shihui_fen" },
+    { "item": "arecadelight:shihui_fen" },
+    { "item": "arecadelight:shihui_fen" },
+    { "item": "arecadelight:shihui_fen" },
+    { "item": "arecadelight:shihui_fen" },
+    { "item": "arecadelight:shihui_fen" },
+    { "item": "arecadelight:shihui_fen" },
+    { "item": "arecadelight:daguo_alloy_nugget" },
+    { "item": "arecadelight:daguo_alloy_nugget" },
+    { "item": "arecadelight:daguo_alloy_nugget" },
+    { "item": "arecadelight:daguo_alloy_nugget" },
+    { "item": "arecadelight:daguo_alloy_nugget" },
+    { "item": "arecadelight:daguo_alloy_nugget" },
+    { "item": "arecadelight:daguo_alloy_nugget" },
+    { "item": "arecadelight:daguo_alloy_nugget" },
+    { "type": "neoforge:single", "amount": 1000, "fluid": "arecadelight:binlang_oil" }
+  ],
+  "results": [
+    { "id": "arecadelight:unpacked_hecheng_10000", "chance": 0.5, "amount": 1 },
+    { "id": "arecadelight:unpacked_daguo_5000", "chance": 0.5, "amount": 1 }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    "NNN",
+                    "NAN",
+                    "NNN"
+                ],
+    "key":  {
+                "N":  {
+                          "item":  "arecadelight:daguo_alloy_nugget"
+                      },
+                "A":  {
+                          "item":  "minecraft:apple"
+                      }
+            },
+    "result":  {
+                   "id":  "arecadelight:binlang_apple"
+               }
+}

@@ -1,0 +1,6 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [ { "item": "arecadelight:roasted_nether_fruit" } ],
+  "tool": { "tag": "forge:tools/knives" },
+  "result": [ { "id": "arecadelight:nether_binlang", "count": 2 } ]
+}

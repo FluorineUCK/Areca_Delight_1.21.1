@@ -1,0 +1,17 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    { "item": "arecadelight:blazing_powder" }, { "item": "arecadelight:blazing_powder" }, { "item": "arecadelight:blazing_powder" }, { "item": "arecadelight:blazing_powder" },
+    { "item": "arecadelight:bulk_shanhe" }, { "item": "arecadelight:bulk_shanhe" }, { "item": "arecadelight:bulk_shanhe" }, { "item": "arecadelight:bulk_shanhe" }, { "item": "arecadelight:bulk_shanhe" },
+    { "item": "arecadelight:bulk_shanhe" }, { "item": "arecadelight:bulk_shanhe" }, { "item": "arecadelight:bulk_shanhe" }, { "item": "arecadelight:bulk_shanhe" }, { "item": "arecadelight:bulk_shanhe" },
+    { "item": "arecadelight:nether_essence" }, { "item": "arecadelight:nether_essence" }, { "item": "arecadelight:nether_essence" },
+    { "item": "arecadelight:nether_essence" }, { "item": "arecadelight:nether_essence" }, { "item": "arecadelight:nether_essence" },
+    { "item": "minecraft:netherite_scrap" }, { "item": "minecraft:netherite_scrap" }, { "item": "minecraft:netherite_scrap" },
+    { "type": "neoforge:single", "amount": 500, "fluid": "arecadelight:nether_blazing_fluid" }
+  ],
+  "results": [
+    { "id": "arecadelight:unwrapped_tianxia", "chance": 0.7 },
+    { "id": "arecadelight:unwrapped_zongheng", "chance": 0.3 }
+  ],
+  "heatRequirement": "superheated"
+}

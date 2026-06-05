@@ -1,0 +1,13 @@
+{
+  "type": "farmersdelight:cooking",
+  "ingredients": [
+    { "tag": "c:drinks/milk" },
+    { "item": "arecadelight:binlang_bread" }
+  ],
+  "result": {
+    "id": "arecadelight:cream_binlang_bread",
+    "count": 1
+  },
+  "experience": 0.2,
+  "cookingtime": 200
+}

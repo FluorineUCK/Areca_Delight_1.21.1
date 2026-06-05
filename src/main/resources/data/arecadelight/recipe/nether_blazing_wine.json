@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "arecadelight:nether_blazing_bucket" },
+    { "item": "minecraft:glass_bottle" },
+    { "item": "minecraft:glass_bottle" }
+  ],
+  "result": {
+    "id": "arecadelight:nether_blazing_wine",
+    "count": 2
+  }
+}

@@ -1,0 +1,19 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    " S ",
+                    "SBS",
+                    "BBB"
+                ],
+    "key":  {
+                "S":  {
+                          "item":  "minecraft:stick"
+                      },
+                "B":  {
+                          "item":  "arecadelight:binlang_zha_compressed_block"
+                      }
+            },
+    "result":  {
+                   "id":  "minecraft:campfire"
+               }
+}

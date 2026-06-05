@@ -1,0 +1,37 @@
+{
+  "type": "create:mixing",
+  "heat_requirement": "superheated",
+  "ingredients": [
+    { "item": "arecadelight:bulk_smoke" },
+    { "item": "arecadelight:bulk_smoke" },
+    { "item": "arecadelight:bulk_smoke" },
+    { "item": "arecadelight:bulk_smoke" },
+    { "item": "arecadelight:bulk_smoke" },
+    { "item": "arecadelight:bulk_smoke" },
+    { "item": "arecadelight:bulk_smoke" },
+    { "item": "arecadelight:bulk_smoke" },
+    { "item": "arecadelight:bulk_smoke" },
+    { "item": "arecadelight:bulk_smoke" },
+    { "item": "arecadelight:bulk_smoke" },
+    { "item": "arecadelight:bulk_smoke" },
+    { "item": "arecadelight:shihui_fen" },
+    { "item": "arecadelight:shihui_fen" },
+    { "item": "arecadelight:shihui_fen" },
+    { "item": "arecadelight:shihui_fen" },
+    { "item": "arecadelight:sculk_powder" },
+    { "item": "arecadelight:sculk_powder" },
+    { "item": "arecadelight:sculk_powder" },
+    { "item": "arecadelight:sculk_powder" },
+    { "item": "arecadelight:ancient_essence" },
+    { "item": "arecadelight:ancient_essence" },
+    { "item": "arecadelight:ancient_essence" },
+    { "item": "arecadelight:ancient_essence" },
+    { "item": "minecraft:ghast_tear" },
+    { "item": "minecraft:ghast_tear" },
+    { "type": "neoforge:single", "amount": 500, "fluid": "arecadelight:binlang_oil" }
+  ],
+  "results": [
+    { "id": "arecadelight:unpacked_yuangu_hecheng_tianxia_a", "chance": 0.6, "amount": 1 },
+    { "id": "arecadelight:unpacked_yuangu_hecheng_tianxia_b", "chance": 0.4, "amount": 1 }
+  ]
+}

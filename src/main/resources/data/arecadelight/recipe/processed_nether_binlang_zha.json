@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "#O#",
+    "###"
+  ],
+  "key": {
+    "#": { "item": "arecadelight:nether_binlang_zha" },
+    "O": { "item": "arecadelight:shihui_fen" }
+  },
+  "result": { "id": "arecadelight:processed_nether_binlang_zha", "count": 8 }
+}

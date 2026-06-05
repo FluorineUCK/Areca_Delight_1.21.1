@@ -1,0 +1,32 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "arecadelight:bulk_longxing"
+    }
+  ],
+  "results": [
+    {
+      "id": "arecadelight:nether_binlang_zha"
+    },
+    {
+      "id": "arecadelight:nether_essence",
+      "count": 2,
+      "chance": 0.5
+    },
+    {
+      "id": "minecraft:netherite_scrap",
+      "chance": 0.22
+    },
+    {
+      "id": "minecraft:gold_ingot",
+      "count": 3,
+      "chance": 0.48
+    },
+    {
+      "id": "arecadelight:nether_mixed_clump",
+      "chance": 0.07
+    }
+  ],
+  "processingTime": 250
+}

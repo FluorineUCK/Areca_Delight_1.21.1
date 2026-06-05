@@ -1,0 +1,17 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    "###",
+                    "###",
+                    "###"
+                ],
+    "key":  {
+                "#":  {
+                          "item":  "arecadelight:processed_ancient_binlang_zha"
+                      }
+            },
+    "result":  {
+                   "count":  1,
+                   "id":  "arecadelight:compressed_ancient_zha"
+               }
+}

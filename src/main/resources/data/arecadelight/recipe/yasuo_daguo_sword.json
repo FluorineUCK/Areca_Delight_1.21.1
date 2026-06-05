@@ -1,0 +1,19 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    "X",
+                    "X",
+                    "#"
+                ],
+    "key":  {
+                "X":  {
+                          "item":  "arecadelight:yasuo_daguo"
+                      },
+                "#":  {
+                          "item":  "arecadelight:binlang_log"
+                      }
+            },
+    "result":  {
+                   "id":  "arecadelight:yasuo_daguo_sword"
+               }
+}

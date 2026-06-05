@@ -1,0 +1,6 @@
+{
+  "type": "create:cutting",
+  "ingredients": [ { "item": "arecadelight:roasted_nether_fruit" } ],
+  "results": [ { "id": "arecadelight:nether_binlang", "count": 2 } ],
+  "processing_time": 50
+}

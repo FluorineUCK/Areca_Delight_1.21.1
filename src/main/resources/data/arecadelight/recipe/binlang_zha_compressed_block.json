@@ -1,0 +1,16 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    "PPP",
+                    "PPP",
+                    "PPP"
+                ],
+    "key":  {
+                "P":  {
+                          "item":  "arecadelight:processed_binlang_zha"
+                      }
+            },
+    "result":  {
+                   "id":  "arecadelight:binlang_zha_compressed_block"
+               }
+}

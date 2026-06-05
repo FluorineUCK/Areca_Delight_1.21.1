@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smelting",
+  "category": "blocks",
+  "cookingtime": 200,
+  "experience": 0.7,
+  "ingredient": {
+    "item": "arecadelight:crude_daguo_alloy"
+  },
+  "result": {
+    "count": 1,
+    "id": "arecadelight:daguo_alloy_nugget"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    { "item": "arecadelight:shihui_fen" },
+    { "item": "minecraft:blaze_powder" }
+  ],
+  "results": [ { "item": "arecadelight:blazing_powder" } ],
+  "heatRequirement": "heated"
+}

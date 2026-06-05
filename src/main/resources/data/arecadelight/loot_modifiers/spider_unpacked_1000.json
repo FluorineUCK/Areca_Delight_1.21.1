@@ -1,0 +1,8 @@
+{
+  "type": "arecadelight:add_item",
+  "conditions": [
+    { "condition": "minecraft:entity_properties", "entity": "this", "predicate": { "type": "minecraft:spider" } },
+    { "condition": "minecraft:random_chance", "chance": 0.01 }
+  ],
+  "item": { "id": "arecadelight:sanzhuang_1000", "Count": 1 }
+}

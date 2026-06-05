@@ -1,0 +1,12 @@
+{
+    "type":  "minecraft:crafting_shapeless",
+    "ingredients":  [
+                        {
+                            "item":  "arecadelight:ancient_essence_block"
+                        }
+                    ],
+    "result":  {
+                   "count":  9,
+                   "id":  "arecadelight:ancient_essence_ingot"
+               }
+}

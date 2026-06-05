@@ -1,0 +1,11 @@
+{
+  "type": "create:crushing",
+  "ingredients": [{ "item": "arecadelight:sanzhuang_gouju_binlang" }],
+  "results": [
+    { "id": "arecadelight:binlang_zha" },
+    { "id": "arecadelight:binlang_zha", "chance": 0.4 },
+    { "id": "minecraft:gold_nugget", "chance": 0.3 },
+    { "id": "arecadelight:packaging_paper", "chance": 0.05 }
+  ],
+  "processingTime": 250
+}

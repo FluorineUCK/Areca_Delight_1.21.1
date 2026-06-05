@@ -1,0 +1,8 @@
+{
+  "type": "create:filling",
+  "ingredients": [
+    { "item": "arecadelight:binlang_bread" },
+    { "type": "neoforge:single", "amount": 250, "fluid": "minecraft:milk" }
+  ],
+  "results": [ { "id": "arecadelight:cream_binlang_bread" } ]
+}

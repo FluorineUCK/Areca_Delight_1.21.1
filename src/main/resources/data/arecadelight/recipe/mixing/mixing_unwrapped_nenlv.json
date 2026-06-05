@@ -1,0 +1,12 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    { "item": "arecadelight:sculk_powder" },
+    { "item": "arecadelight:blazing_powder" },
+    { "item": "arecadelight:crude_nether_binlang", "count": 3 },
+    { "item": "minecraft:warped_fungus", "count": 2 },
+    { "fluid": "arecadelight:nether_blazing_fluid", "amount": 250 }
+  ],
+  "results": [ { "id": "arecadelight:unwrapped_nenlv" } ],
+  "heatRequirement": "heated"
+}

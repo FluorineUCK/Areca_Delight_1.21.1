@@ -1,0 +1,23 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "arecadelight:bulk_lianghuang"
+    }
+  ],
+  "results": [
+    {
+      "id": "arecadelight:nether_binlang_zha"
+    },
+    {
+      "id": "minecraft:gold_nugget",
+      "count": 3,
+      "chance": 0.45
+    },
+    {
+      "id": "create:crushed_raw_gold",
+      "chance": 0.35
+    }
+  ],
+  "processingTime": 250
+}

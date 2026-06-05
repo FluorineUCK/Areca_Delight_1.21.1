@@ -1,0 +1,8 @@
+{
+  "type": "create:filling",
+  "ingredients": [
+    { "item": "arecadelight:daguo" },
+    { "type": "neoforge:single", "amount": 100, "fluid": "arecadelight:binlang_oil" }
+  ],
+  "results": [{ "id": "arecadelight:cuzhi_daguo" }]
+}

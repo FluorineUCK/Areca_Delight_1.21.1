@@ -1,0 +1,21 @@
+{
+  "parent": "block/block",
+  "textures": {
+    "particle": "arecadelight:block/binlang_log_middle",
+    "texture": "arecadelight:block/binlang_log_middle"
+  },
+  "elements": [
+    {
+      "from": [4, 0, 4],
+      "to": [12, 16, 12],
+      "faces": {
+        "down": {"texture": "#texture", "cullface": "down"},
+        "up": {"texture": "#texture", "cullface": "up"},
+        "north": {"texture": "#texture", "cullface": "north"},
+        "south": {"texture": "#texture", "cullface": "south"},
+        "west": {"texture": "#texture", "cullface": "west"},
+        "east": {"texture": "#texture", "cullface": "east"}
+      }
+    }
+  ]
+}

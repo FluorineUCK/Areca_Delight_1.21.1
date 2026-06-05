@@ -1,0 +1,12 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    { "item": "arecadelight:binlang_zha_compressed_block" },
+    { "item": "arecadelight:binlang_zha_compressed_block" },
+    { "item": "arecadelight:binlang_zha_compressed_block" },
+    { "item": "arecadelight:binlang_zha_compressed_block" }
+  ],
+  "results": [
+    { "id": "arecadelight:crude_daguo_alloy" }
+  ]
+}

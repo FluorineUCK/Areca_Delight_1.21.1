@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "cookingtime": 200,
+  "experience": 0.0,
+  "ingredient": {
+    "item": "arecadelight:ancient_daguo"
+  },
+  "result": {
+    "count": 1,
+    "id": "arecadelight:antique_binlang"
+  }
+}

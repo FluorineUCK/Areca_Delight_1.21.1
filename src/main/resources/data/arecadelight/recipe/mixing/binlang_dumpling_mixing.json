@@ -1,0 +1,14 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    { "item": "arecadelight:binlang_dough" },
+    [ { "item": "arecadelight:daguo" }, { "item": "arecadelight:cuzhi_daguo" } ],
+    [ { "item": "arecadelight:daguo" }, { "item": "arecadelight:cuzhi_daguo" } ],
+    { "tag": "c:crops/cabbage" },
+    { "item": "arecadelight:binlang_shuye" }
+  ],
+  "results": [
+    { "id": "arecadelight:binlang_dumpling", "count": 2 }
+  ],
+  "heatRequirement": "heated"
+}

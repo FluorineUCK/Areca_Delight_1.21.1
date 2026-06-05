@@ -1,0 +1,9 @@
+{
+  "ingredient": {
+    "item": "arecadelight:cuzhi_daguo_alloy"
+  },
+  "size": "small",
+  "weight": "medium",
+  "forging_temp": 300,
+  "max_temp": 800
+}

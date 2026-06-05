@@ -1,0 +1,14 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    { "item": "arecadelight:blazing_powder" }, { "item": "arecadelight:blazing_powder" }, { "item": "arecadelight:blazing_powder" }, { "item": "arecadelight:blazing_powder" },
+    { "item": "arecadelight:bulk_lianghuang" }, { "item": "arecadelight:bulk_lianghuang" }, { "item": "arecadelight:bulk_lianghuang" },
+    { "item": "arecadelight:bulk_lianghuang" }, { "item": "arecadelight:bulk_lianghuang" }, { "item": "arecadelight:bulk_lianghuang" },
+    { "item": "tese_les_hi:sanzhuang_hecheng_tianxia" }, { "item": "tese_les_hi:sanzhuang_hecheng_tianxia" }, { "item": "tese_les_hi:sanzhuang_hecheng_tianxia" },
+    { "item": "tese_les_hi:sanzhuang_hecheng_tianxia" }, { "item": "tese_les_hi:sanzhuang_hecheng_tianxia" }, { "item": "tese_les_hi:sanzhuang_hecheng_tianxia" },
+    { "item": "arecadelight:nether_essence" }, { "item": "arecadelight:nether_essence" }, { "item": "arecadelight:nether_essence" },
+    { "type": "neoforge:single", "amount": 600, "fluid": "arecadelight:nether_blazing_fluid" }
+  ],
+  "results": [ { "id": "arecadelight:unwrapped_zongheng" } ],
+  "heatRequirement": "superheated"
+}

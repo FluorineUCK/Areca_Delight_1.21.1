@@ -1,0 +1,13 @@
+{
+  "type": "arecadelight:ancient_daguo_drop",
+  "conditions": [
+    {
+      "condition": "minecraft:location_check",
+      "predicate": {
+        "block": { "blocks": ["minecraft:sculk_sensor"] }
+      }
+    }
+  ],
+  "item": "arecadelight:ancient_daguo_sapling",
+  "chance": 0.25
+}

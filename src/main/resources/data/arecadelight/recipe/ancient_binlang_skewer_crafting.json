@@ -1,0 +1,25 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    "AA",
+                    "AA",
+                    "SS"
+                ],
+    "key":  {
+                "A":  [
+                          {
+                              "item":  "arecadelight:ancient_binlang"
+                          },
+                          {
+                              "item":  "arecadelight:crude_ancient_binlang"
+                          }
+                      ],
+                "S":  {
+                          "item":  "minecraft:stick"
+                      }
+            },
+    "result":  {
+                   "count":  2,
+                   "id":  "arecadelight:ancient_binlang_skewer"
+               }
+}

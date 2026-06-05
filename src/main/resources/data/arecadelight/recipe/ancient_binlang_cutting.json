@@ -1,0 +1,14 @@
+
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    { "item": "arecadelight:antique_binlang" }
+  ],
+  "tool": [
+    { "type": "farmersdelight:item_ability", "action": "knife_dig" },
+    { "tag": "c:tools/knife" }
+  ],
+  "result": [
+    { "item": { "id": "arecadelight:ancient_binlang", "count": 2 }}
+  ]
+}

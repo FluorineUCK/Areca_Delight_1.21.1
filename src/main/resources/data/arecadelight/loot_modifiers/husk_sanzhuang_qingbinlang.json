@@ -1,0 +1,12 @@
+{
+  "type": "arecadelight:add_item",
+  "conditions": [
+    {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": { "type": "minecraft:husk" }
+    },
+    { "condition": "minecraft:random_chance", "chance": 0.3 }
+  ],
+  "item": { "id": "arecadelight:qing_binlang", "Count": 1 }
+}

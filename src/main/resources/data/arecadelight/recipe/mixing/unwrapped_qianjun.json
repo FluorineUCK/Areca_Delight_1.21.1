@@ -1,0 +1,13 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    { "item": "arecadelight:blazing_powder" }, { "item": "arecadelight:blazing_powder" }, { "item": "arecadelight:blazing_powder" },
+    { "item": "arecadelight:bulk_dailv" }, { "item": "arecadelight:bulk_dailv" }, { "item": "arecadelight:bulk_dailv" },
+    { "item": "arecadelight:bulk_dailv" }, { "item": "arecadelight:bulk_dailv" }, { "item": "arecadelight:bulk_dailv" },
+    { "item": "arecadelight:nether_essence" }, { "item": "arecadelight:nether_essence" }, { "item": "arecadelight:nether_essence" },
+    { "item": "minecraft:shroomlight" }, { "item": "minecraft:shroomlight" },
+    { "type": "neoforge:single", "amount": 500, "fluid": "arecadelight:nether_blazing_fluid" }
+  ],
+  "results": [ { "id": "arecadelight:unwrapped_qianjun" } ],
+  "heatRequirement": "superheated"
+}

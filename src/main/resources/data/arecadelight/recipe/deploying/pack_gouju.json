@@ -1,0 +1,8 @@
+{
+  "type": "create:deploying",
+  "ingredients": [
+    { "item": "arecadelight:unpacked_gouju_binlang" },
+    { "item": "arecadelight:packaging_paper" }
+  ],
+  "results": [{ "id": "arecadelight:gouju_binlang" }]
+}

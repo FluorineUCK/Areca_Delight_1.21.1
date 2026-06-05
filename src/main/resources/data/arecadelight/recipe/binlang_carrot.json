@@ -1,0 +1,19 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    "RRR",
+                    "RCR",
+                    "RRR"
+                ],
+    "key":  {
+                "R":  {
+                          "item":  "arecadelight:cuzhi_daguo"
+                      },
+                "C":  {
+                          "item":  "minecraft:carrot"
+                      }
+            },
+    "result":  {
+                   "id":  "arecadelight:binlang_carrot"
+               }
+}

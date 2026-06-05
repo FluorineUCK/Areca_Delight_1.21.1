@@ -1,0 +1,11 @@
+{
+  "type": "create:deploying",
+  "ingredients": [
+    { "item": "arecadelight:jingpin_daguo" },
+    { "tag": "minecraft:axes" }
+  ],
+  "results": [
+    { "id": "arecadelight:sanzhuang_jingpin_daguo", "count": 6 }
+  ],
+  "keepHeldItem": true
+}

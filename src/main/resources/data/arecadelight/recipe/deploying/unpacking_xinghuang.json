@@ -1,0 +1,11 @@
+{
+  "type": "create:deploying",
+  "ingredients": [
+    { "item": "arecadelight:huiweiwang_xinghuang" },
+    { "tag": "minecraft:axes" }
+  ],
+  "results": [
+    { "id": "arecadelight:bulk_xinghuang", "count": 6 }
+  ],
+  "keepHeldItem": true
+}

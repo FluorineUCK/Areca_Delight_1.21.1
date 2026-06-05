@@ -1,0 +1,22 @@
+{
+  "type": "create:mixing",
+  "heat_requirement": "heated",
+  "ingredients": [
+    { "item": "arecadelight:sanzhuang_jindao" },
+    { "item": "arecadelight:sanzhuang_jindao" },
+    { "item": "arecadelight:sanzhuang_jindao" },
+    { "item": "arecadelight:sanzhuang_jindao" },
+    { "item": "arecadelight:sanzhuang_jindao" },
+    { "item": "arecadelight:sanzhuang_jindao" },
+    { "item": "arecadelight:shihui_fen" },
+    { "item": "arecadelight:shihui_fen" },
+    { "item": "arecadelight:shihui_fen" },
+    { "item": "arecadelight:shihui_fen" },
+    { "item": "arecadelight:shihui_fen" },
+    { "item": "arecadelight:shihui_fen" },
+    { "type": "neoforge:single", "amount": 250, "fluid": "arecadelight:binlang_oil" }
+  ],
+  "results": [
+    { "id": "arecadelight:unpacked_daguo_200" }
+  ]
+}

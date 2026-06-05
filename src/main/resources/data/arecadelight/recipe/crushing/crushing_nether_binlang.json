@@ -1,0 +1,17 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    { "item": "arecadelight:nether_binlang" }
+  ],
+  "results": [
+    {
+      "id": "arecadelight:nether_binlang_zha",
+      "chance": 0.65
+    },
+    {
+      "id": "arecadelight:nether_binlang_zha",
+      "chance": 0.65
+    }
+  ],
+  "processingTime": 100
+}

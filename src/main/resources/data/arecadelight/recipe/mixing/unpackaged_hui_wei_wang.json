@@ -1,0 +1,18 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    { "item": "arecadelight:crude_ancient_binlang" },
+    { "item": "arecadelight:crude_ancient_binlang" },
+    { "item": "arecadelight:crude_ancient_binlang" },
+    { "item": "arecadelight:crude_ancient_binlang" },
+    { "item": "arecadelight:compressed_ancient_binlang" },
+    { "item": "arecadelight:sculk_powder" },
+    { "item": "arecadelight:sculk_powder" },
+    { "item": "arecadelight:shihui_fen" },
+    { "item": "arecadelight:shihui_fen" },
+    { "type": "neoforge:single", "amount": 250, "fluid": "arecadelight:binlang_oil" }
+  ],
+  "results": [
+    { "id": "arecadelight:unpacked_reweiwang", "amount": 1 }
+  ]
+}

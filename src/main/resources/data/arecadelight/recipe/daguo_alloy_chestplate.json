@@ -1,0 +1,16 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    "I I",
+                    "III",
+                    "III"
+                ],
+    "key":  {
+                "I":  {
+                          "item":  "arecadelight:daguo_alloy_ingot"
+                      }
+            },
+    "result":  {
+                   "id":  "arecadelight:daguo_alloy_chestplate"
+               }
+}

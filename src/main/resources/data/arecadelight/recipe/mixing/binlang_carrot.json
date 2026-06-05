@@ -1,0 +1,17 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    { "item": "minecraft:carrot" },
+    { "item": "arecadelight:cuzhi_daguo" },
+    { "item": "arecadelight:cuzhi_daguo" },
+    { "item": "arecadelight:cuzhi_daguo" },
+    { "item": "arecadelight:cuzhi_daguo" },
+    { "item": "arecadelight:cuzhi_daguo" },
+    { "item": "arecadelight:cuzhi_daguo" },
+    { "item": "arecadelight:cuzhi_daguo" },
+    { "item": "arecadelight:cuzhi_daguo" }
+  ],
+  "results": [
+    { "id": "arecadelight:binlang_carrot" }
+  ]
+}

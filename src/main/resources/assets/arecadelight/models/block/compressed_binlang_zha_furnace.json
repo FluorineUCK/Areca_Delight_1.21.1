@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "particle": "arecadelight:block/furnace_side",
+    "down": "arecadelight:block/furnace_side",
+    "up": "arecadelight:block/furnace_side",
+    "north": "arecadelight:block/furnace_front",
+    "east": "arecadelight:block/furnace_side",
+    "south": "arecadelight:block/furnace_side",
+    "west": "arecadelight:block/furnace_side"
+  }
+}

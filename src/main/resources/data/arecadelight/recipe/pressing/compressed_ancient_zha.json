@@ -1,0 +1,19 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    { "item": "arecadelight:processed_ancient_binlang_zha" },
+    { "item": "arecadelight:processed_ancient_binlang_zha" },
+    { "item": "arecadelight:processed_ancient_binlang_zha" },
+    { "item": "arecadelight:processed_ancient_binlang_zha" },
+    { "item": "arecadelight:processed_ancient_binlang_zha" },
+    { "item": "arecadelight:processed_ancient_binlang_zha" },
+    { "item": "arecadelight:processed_ancient_binlang_zha" },
+    { "item": "arecadelight:processed_ancient_binlang_zha" },
+    { "item": "arecadelight:processed_ancient_binlang_zha" }
+  ],
+  "results": [
+    {
+      "id": "arecadelight:compressed_ancient_zha"
+    }
+  ]
+}

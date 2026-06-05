@@ -1,0 +1,10 @@
+{
+  "type": "create:deploying",
+  "ingredients": [
+    { "item": "arecadelight:unpacked_smoke" },
+    { "item": "arecadelight:packaging_paper" }
+  ],
+  "results": [
+    { "id": "arecadelight:pack_smoke" }
+  ]
+}

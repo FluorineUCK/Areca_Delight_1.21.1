@@ -1,0 +1,14 @@
+{
+  "type": "create:filling",
+  "ingredients": [
+    {
+      "item": "arecadelight:packaging_paper"
+    },
+    { "type": "neoforge:single", "amount": 250, "fluid": "arecadelight:nether_blazing_fluid" }
+  ],
+  "results": [
+    {
+      "id": "arecadelight:blazing_fiber_paper"
+    }
+  ]
+}

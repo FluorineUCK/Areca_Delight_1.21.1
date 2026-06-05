@@ -1,0 +1,9 @@
+{
+  "ingredient": {
+    "item": "arecadelight:qing_binlang"
+  },
+  "size": "tiny",
+  "weight": "very_light",
+  "forging_temp": 150,
+  "max_temp": 400
+}

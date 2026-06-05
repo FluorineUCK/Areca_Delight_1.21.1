@@ -1,0 +1,19 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "minecraft:warped_wart_block"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:warped_fungus",
+      "chance": 0.15
+    },
+    {
+      "id": "arecadelight:sculk_powder",
+      "chance": 0.05
+    }
+  ],
+  "processingTime": 150
+}

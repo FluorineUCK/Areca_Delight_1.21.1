@@ -1,0 +1,8 @@
+{
+  "type": "create:crushing",
+  "ingredients": [ { "item": "minecraft:ender_pearl" } ],
+  "results": [
+    { "id": "arecadelight:sculk_powder", "chance": 0.3 }
+  ],
+  "processingTime": 100
+}

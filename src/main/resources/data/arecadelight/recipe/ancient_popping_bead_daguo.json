@@ -1,0 +1,31 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    "GGL",
+                    "PPP",
+                    "BBB"
+                ],
+    "key":  {
+                "G":  {
+                          "item":  "arecadelight:ancient_daguo"
+                      },
+                "L":  {
+                          "item":  "arecadelight:binlang_shuye"
+                      },
+                "P":  {
+                          "item":  "minecraft:gunpowder"
+                      },
+                "B":  [
+                          {
+                              "item":  "minecraft:bone_meal"
+                          },
+                          {
+                              "item":  "arecadelight:shihui_fen"
+                          }
+                      ]
+            },
+    "result":  {
+                   "count":  3,
+                   "id":  "arecadelight:ancient_popping_bead_daguo"
+               }
+}

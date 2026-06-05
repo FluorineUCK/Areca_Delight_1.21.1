@@ -1,0 +1,19 @@
+{
+  "type": "farmersdelight:cooking",
+  "ingredients": [
+    { "item": "arecadelight:binlang_dough" },
+    { "item": "arecadelight:daguo" },
+    { "item": "arecadelight:daguo" },
+    { "tag": "c:crops/cabbage" }
+  ],
+  "result": {
+    "id": "arecadelight:binlang_dumpling",
+    "count": 2
+  },
+  "container": {
+    "id": "arecadelight:binlang_shuye",
+    "count": 1
+  },
+  "experience": 0.2,
+  "cookingtime": 200
+}

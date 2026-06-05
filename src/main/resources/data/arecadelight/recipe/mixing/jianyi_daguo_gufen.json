@@ -1,0 +1,12 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    { "item": "arecadelight:binlang_shuye" },
+    { "item": "arecadelight:qing_binlang" },
+    { "item": "minecraft:bone_meal" },
+    { "item": "minecraft:bone_meal" }
+  ],
+  "results": [
+    { "id": "arecadelight:jianyi_daguo" , "count": 2}
+  ]
+}

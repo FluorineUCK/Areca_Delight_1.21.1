@@ -1,0 +1,59 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "farmersdelight:cooked_rice"
+  },
+  "results": [
+    {
+      "id": "arecadelight:binlang_sushi",
+      "count": 2
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "farmersdelight:cooked_rice"
+        },
+        [
+          {
+            "item": "arecadelight:daguo"
+          },
+          {
+            "item": "arecadelight:cuzhi_daguo"
+          }
+        ]
+      ],
+      "results": [
+        {
+          "id": "farmersdelight:cooked_rice"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "farmersdelight:cooked_rice"
+        },
+        [
+          {
+            "item": "arecadelight:daguo"
+          },
+          {
+            "item": "arecadelight:cuzhi_daguo"
+          }
+        ]
+      ],
+      "results": [
+        {
+          "id": "farmersdelight:cooked_rice"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "farmersdelight:cooked_rice"
+  }
+}

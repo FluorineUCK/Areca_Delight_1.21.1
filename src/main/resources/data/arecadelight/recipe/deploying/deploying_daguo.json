@@ -1,0 +1,14 @@
+{
+  "type": "create:deploying",
+  "ingredients": [
+    { "item": "arecadelight:binlang" },
+    [
+      { "tag": "minecraft:axes" },
+      { "tag": "farmersdelight:tools/knives" }
+    ]
+  ],
+  "results": [
+    { "id": "arecadelight:daguo", "count": 2 }
+  ],
+  "keepHeldItem": true
+}

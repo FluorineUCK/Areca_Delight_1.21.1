@@ -1,0 +1,11 @@
+{
+    "type":  "minecraft:campfire_cooking",
+    "ingredient":  {
+                       "item":  "arecadelight:binlang_dough"
+                   },
+    "result":  {
+                   "id":  "arecadelight:binlang_bread"
+               },
+    "experience":  0.35,
+    "cookingtime":  200
+}

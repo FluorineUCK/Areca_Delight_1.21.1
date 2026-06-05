@@ -1,0 +1,11 @@
+{
+    "type":  "minecraft:smelting",
+    "ingredient":  {
+                       "item":  "minecraft:sculk"
+                   },
+    "result":  {
+                   "id":  "arecadelight:sculk_powder"
+               },
+    "experience":  0.5,
+    "cookingtime":  200
+}

@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    "arecadelight:binlang_stage4_bottom",
+    "arecadelight:binlang_stage4_middle",
+    "arecadelight:binlang_leaves",
+    "arecadelight:binlang_stage4_top",
+
+    "arecadelight:ancient_log_bottom",
+    "arecadelight:ancient_log_middle",
+    "arecadelight:ancient_log_full",
+    "arecadelight:ancient_leaves",
+
+    "arecadelight:nether_binlang_stem_bottom",
+    "arecadelight:nether_binlang_stem_middle"
+  ]
+}

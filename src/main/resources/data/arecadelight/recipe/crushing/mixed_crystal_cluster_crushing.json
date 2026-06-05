@@ -1,0 +1,19 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    { "item": "arecadelight:mixed_crystal_cluster" }
+  ],
+  "results": [
+    { "id": "minecraft:redstone", "count": 2 },
+    { "id": "minecraft:lapis_lazuli", "count": 2 },
+    { "id": "minecraft:quartz", "count": 1 },
+    { "id": "minecraft:glowstone_dust", "count": 2 },
+    { "id": "minecraft:amethyst_shard", "count": 2 },
+    { "id": "minecraft:redstone", "chance": 0.5 },
+    { "id": "minecraft:lapis_lazuli", "chance": 0.5 },
+    { "id": "minecraft:quartz", "chance": 0.5 },
+    { "id": "minecraft:glowstone_dust", "chance": 0.5 },
+    { "id": "minecraft:amethyst_shard", "chance": 0.5 }
+  ],
+  "processingTime": 500
+}

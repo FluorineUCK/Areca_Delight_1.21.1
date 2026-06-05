@@ -1,0 +1,24 @@
+{
+  "replace": false,
+  "values": [
+    "arecadelight:nether_blazing_helmet",
+    "arecadelight:ancient_essence_helmet",
+    "arecadelight:daguo_alloy_helmet",
+    "arecadelight:compressed_binlang_helmet",
+
+    "arecadelight:nether_blazing_chestplate",
+    "arecadelight:ancient_essence_chestplate",
+    "arecadelight:daguo_alloy_chestplate",
+    "arecadelight:compressed_binlang_chestplate",
+
+    "arecadelight:nether_blazing_leggings",
+    "arecadelight:ancient_essence_leggings",
+    "arecadelight:daguo_alloy_leggings",
+    "arecadelight:compressed_binlang_leggings",
+
+    "arecadelight:nether_blazing_boots",
+    "arecadelight:ancient_essence_boots",
+    "arecadelight:daguo_alloy_boots",
+    "arecadelight:compressed_binlang_boots"
+  ]
+}

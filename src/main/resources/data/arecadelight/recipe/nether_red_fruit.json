@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "OAO",
+    "ACA",
+    "OAO"
+  ],
+  "key": {
+    "A": {
+      "item": "arecadelight:ancient_essence_upgrade_smithing_template"
+    },
+    "C": {
+      "item": "arecadelight:molten_heart"
+    },
+    "O": {
+      "item": "arecadelight:blazing_powder"
+    }
+  },
+  "result": {
+    "id": "arecadelight:nether_red_fruit",
+    "count": 1
+  }
+}

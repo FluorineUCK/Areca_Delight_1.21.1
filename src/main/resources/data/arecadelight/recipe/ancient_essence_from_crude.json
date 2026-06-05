@@ -1,0 +1,11 @@
+{
+    "type":  "minecraft:smelting",
+    "ingredient":  {
+                       "item":  "arecadelight:crude_ancient_essence"
+                   },
+    "result":  {
+                   "id":  "arecadelight:ancient_essence"
+               },
+    "experience":  1.0,
+    "cookingtime":  200
+}

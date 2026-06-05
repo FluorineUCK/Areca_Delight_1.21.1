@@ -1,0 +1,11 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    { "item": "minecraft:apple" },
+    { "item": "arecadelight:daguo_alloy_nugget" }, { "item": "arecadelight:daguo_alloy_nugget" },
+    { "item": "arecadelight:daguo_alloy_nugget" }, { "item": "arecadelight:daguo_alloy_nugget" },
+    { "item": "arecadelight:daguo_alloy_nugget" }, { "item": "arecadelight:daguo_alloy_nugget" },
+    { "item": "arecadelight:daguo_alloy_nugget" }, { "item": "arecadelight:daguo_alloy_nugget" }
+  ],
+  "results": [ { "id": "arecadelight:binlang_apple" } ]
+}

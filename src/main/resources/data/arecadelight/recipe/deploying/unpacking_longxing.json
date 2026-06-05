@@ -1,0 +1,11 @@
+{
+  "type": "create:deploying",
+  "ingredients": [
+    { "item": "arecadelight:huiweiwang_longxing" },
+    { "tag": "minecraft:axes" }
+  ],
+  "results": [
+    { "id": "arecadelight:bulk_longxing", "count": 8 }
+  ],
+  "keepHeldItem": true
+}

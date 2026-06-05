@@ -1,0 +1,17 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    { "item": "minecraft:apple" },
+    { "item": "arecadelight:daguo_alloy_ingot" },
+    { "item": "arecadelight:daguo_alloy_ingot" },
+    { "item": "arecadelight:daguo_alloy_ingot" },
+    { "item": "arecadelight:daguo_alloy_ingot" },
+    { "item": "arecadelight:daguo_alloy_ingot" },
+    { "item": "arecadelight:daguo_alloy_ingot" },
+    { "item": "arecadelight:daguo_alloy_ingot" },
+    { "item": "arecadelight:daguo_alloy_ingot" }
+  ],
+  "results": [
+    { "id": "arecadelight:enchanted_binlang_apple" }
+  ]
+}

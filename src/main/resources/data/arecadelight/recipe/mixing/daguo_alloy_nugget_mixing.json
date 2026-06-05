@@ -1,0 +1,18 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "item": "arecadelight:ancient_essence"
+    },
+    {
+      "fluid": "arecadelight:binlang_oil",
+      "amount": 500
+    }
+  ],
+  "results": [
+    {
+      "id": "arecadelight:daguo_alloy_nugget"
+    }
+  ],
+  "heatRequirement": "heated"
+}

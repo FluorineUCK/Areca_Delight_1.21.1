@@ -1,0 +1,8 @@
+{
+  "type": "create:deploying",
+  "ingredients": [
+    { "item": "arecadelight:unwrapped_dailv" },
+    { "item": "arecadelight:blazing_fiber_paper" }
+  ],
+  "results": [ { "id": "arecadelight:huiweiwang_dailv" } ]
+}

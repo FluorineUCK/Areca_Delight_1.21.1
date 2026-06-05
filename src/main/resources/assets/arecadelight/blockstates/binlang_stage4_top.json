@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "mature=false": {
+      "model": "arecadelight:block/binlang_stage4_top"
+    },
+    "mature=true": {
+      "model": "arecadelight:block/binlang_stage4_top_mature"
+    }
+  }
+}

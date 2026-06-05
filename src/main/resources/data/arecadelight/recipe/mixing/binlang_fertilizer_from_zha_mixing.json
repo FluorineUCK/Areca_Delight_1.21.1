@@ -1,0 +1,18 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    { "item": "arecadelight:binlang_zha" },
+    { "item": "arecadelight:binlang_zha" },
+    { "item": "arecadelight:binlang_zha" },
+    { "item": "arecadelight:binlang_zha" },
+    { "item": "arecadelight:binlang_zha" },
+    { "item": "arecadelight:binlang_zha" },
+    { "item": "arecadelight:qing_binlang" }
+  ],
+  "results": [
+    {
+      "id": "arecadelight:binlang_fertilizer",
+      "count": 1
+    }
+  ]
+}

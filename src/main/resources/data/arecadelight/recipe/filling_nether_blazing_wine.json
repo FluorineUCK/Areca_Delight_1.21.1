@@ -1,0 +1,10 @@
+{
+  "type": "create:filling",
+  "ingredients": [
+    { "item": "minecraft:glass_bottle" },
+    { "type": "neoforge:single", "amount": 500, "fluid": "arecadelight:nether_blazing_fluid" }
+  ],
+  "results": [
+    { "id": "arecadelight:nether_blazing_wine" }
+  ]
+}

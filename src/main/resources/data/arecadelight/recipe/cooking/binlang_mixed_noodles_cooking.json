@@ -1,0 +1,20 @@
+{
+  "type": "farmersdelight:cooking",
+  "ingredients": [
+    { "item": "arecadelight:daguo" },
+    { "item": "arecadelight:daguo" },
+    { "item": "arecadelight:raw_binlang_pasta" },
+    { "tag": "c:crops" },
+    { "tag": "c:crops" }
+  ],
+  "result": {
+    "id": "arecadelight:binlang_mixed_noodles",
+    "count": 1
+  },
+  "container": {
+    "id": "minecraft:bowl",
+    "count": 1
+  },
+  "experience": 1.0,
+  "cookingtime": 200
+}

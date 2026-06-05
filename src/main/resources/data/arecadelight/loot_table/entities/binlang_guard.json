@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {
+      "name": "fixed_drop",
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "arecadelight:molten_heart"
+        }
+      ]
+    },
+    {
+      "name": "random_pool",
+      "rolls": 5,
+      "entries": [
+        { "type": "minecraft:item", "name": "arecadelight:hecheng_10000" },
+        { "type": "minecraft:item", "name": "arecadelight:daguo_200_bag" },
+        { "type": "minecraft:item", "name": "arecadelight:daguo_1000_bag" },
+        { "type": "minecraft:item", "name": "arecadelight:daguo_5000_bag" },
+        { "type": "minecraft:item", "name": "arecadelight:pack_yuangu_hecheng_tianxia_c" },
+        { "type": "minecraft:item", "name": "arecadelight:pack_yuangu_hecheng_tianxia_b" },
+        { "type": "minecraft:item", "name": "arecadelight:pack_yuangu_hecheng_tianxia_a" },
+        { "type": "minecraft:item", "name": "arecadelight:pack_yuangu_hecheng_tianxia_s" }
+      ]
+    }
+  ]
+}

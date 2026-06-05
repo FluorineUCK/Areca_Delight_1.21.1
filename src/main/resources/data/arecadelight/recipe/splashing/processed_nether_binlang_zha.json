@@ -1,0 +1,36 @@
+{
+  "type": "create:splashing",
+  "ingredients": [
+    {
+      "item": "arecadelight:processed_nether_binlang_zha"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:blaze_powder",
+      "chance": 0.15
+    },
+    {
+      "id": "arecadelight:blazing_powder",
+      "chance": 0.1
+    },
+    {
+      "id": "minecraft:quartz",
+      "chance": 0.25
+    },
+    {
+      "id": "minecraft:gold_nugget",
+      "count": 2,
+      "chance": 0.45
+    },
+    {
+      "id": "minecraft:netherite_scrap",
+      "chance": 0.02
+    },
+    {
+      "id": "minecraft:wither_skeleton_skull",
+      "chance": 0.001
+    }
+  ],
+  "processingTime": 200
+}

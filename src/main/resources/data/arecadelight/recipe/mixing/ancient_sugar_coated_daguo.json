@@ -1,0 +1,17 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    { "item": "arecadelight:ancient_daguo" },
+    { "item": "arecadelight:binlang_shuye" },
+    { "item": "minecraft:sugar" },
+    { "item": "minecraft:rotten_flesh" },
+    { "item": "minecraft:rotten_flesh" },
+    { "item": "minecraft:rotten_flesh" },
+    { "item": "arecadelight:shihui_fen" },
+    { "item": "arecadelight:shihui_fen" },
+    { "item": "arecadelight:shihui_fen" }
+  ],
+  "results": [
+    { "id": "arecadelight:ancient_sugar_coated_daguo" , "count": 2}
+  ]
+}

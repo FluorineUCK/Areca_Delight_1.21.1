@@ -1,0 +1,19 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    " SL",
+                    "S L",
+                    " SL"
+                ],
+    "key":  {
+                "S":  {
+                          "item":  "arecadelight:yasuo_daguo"
+                      },
+                "L":  {
+                          "item":  "arecadelight:binlang_shuye"
+                      }
+            },
+    "result":  {
+                   "id":  "arecadelight:compressed_binlang_bow"
+               }
+}

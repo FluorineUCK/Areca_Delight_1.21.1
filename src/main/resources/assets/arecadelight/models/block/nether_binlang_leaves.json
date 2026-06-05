@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "arecadelight:block/nether_binlang_leaves"
+  }
+}

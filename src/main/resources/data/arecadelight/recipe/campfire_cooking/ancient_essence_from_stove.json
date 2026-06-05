@@ -1,0 +1,11 @@
+{
+    "type":  "farmersdelight:stove_cooking",
+    "ingredient":  {
+                       "item":  "arecadelight:crude_ancient_essence"
+                   },
+    "result":  {
+                   "id":  "arecadelight:ancient_essence"
+               },
+    "experience":  0.7,
+    "cookingtime":  200
+}

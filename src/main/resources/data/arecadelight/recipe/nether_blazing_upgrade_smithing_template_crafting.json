@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "OBO",
+    "ADA",
+    "OAO"
+  ],
+  "key": {
+    "A": { "item": "arecadelight:nether_essence_ingot" },
+    "B": { "item": "arecadelight:ancient_essence_upgrade_smithing_template" },
+    "D": { "item": "arecadelight:molten_heart" },
+    "O": { "item": "arecadelight:compressed_nether_binlang_zha_block" }
+  },
+  "result": {
+    "id": "arecadelight:nether_blazing_upgrade_smithing_template",
+    "count": 1
+  }
+}

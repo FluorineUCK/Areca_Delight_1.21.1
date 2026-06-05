@@ -1,0 +1,32 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "arecadelight:bulk_tianxia"
+    }
+  ],
+  "results": [
+    {
+      "id": "arecadelight:nether_binlang_zha"
+    },
+    {
+      "id": "arecadelight:nether_essence",
+      "count": 2,
+      "chance": 0.45
+    },
+    {
+      "id": "minecraft:netherite_scrap",
+      "chance": 0.12
+    },
+    {
+      "id": "minecraft:gold_ingot",
+      "count": 2,
+      "chance": 0.32
+    },
+    {
+      "id": "arecadelight:nether_mixed_clump",
+      "chance": 0.04
+    }
+  ],
+  "processingTime": 250
+}

@@ -1,0 +1,13 @@
+{
+  "type": "create:deploying",
+  "ingredients": [
+    { "item": "minecraft:stick" },
+    [
+      { "item": "arecadelight:daguo" },
+      { "item": "arecadelight:cuzhi_daguo" }
+    ]
+  ],
+  "results": [
+    { "id": "arecadelight:binlang_skewer" }
+  ]
+}

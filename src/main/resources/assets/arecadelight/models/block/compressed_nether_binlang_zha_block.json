@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "arecadelight:block/compressed_nether_binlang_zha_block"
+  }
+}

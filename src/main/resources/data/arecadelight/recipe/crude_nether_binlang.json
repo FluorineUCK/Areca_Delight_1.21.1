@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AAA",
+    "BCD",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "item": "arecadelight:nether_binlang"
+    },
+    "B": {
+      "item": "arecadelight:binlang_oil_bucket"
+    },
+    "C": [
+      {
+        "item": "arecadelight:shihui_fen"
+      },
+      {
+        "item": "minecraft:bone_meal"
+      }
+    ],
+    "D": {
+      "item": "arecadelight:nether_blazing_bucket"
+    }
+  },
+  "result": {
+    "id": "arecadelight:crude_nether_binlang",
+    "count": 6
+  }
+}

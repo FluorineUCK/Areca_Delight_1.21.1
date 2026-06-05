@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "arecadelight:nether_blazing_shovel",
+    "arecadelight:ancient_essence_shovel",
+    "arecadelight:daguo_alloy_shovel",
+    "arecadelight:compressed_binlang_shovel"
+  ]
+}

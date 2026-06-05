@@ -1,0 +1,17 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    { "item": "arecadelight:qing_binlang" },
+    { "item": "arecadelight:qing_binlang" },
+    { "item": "arecadelight:qing_binlang" },
+    { "item": "arecadelight:binlang_shuye" },
+    { "item": "arecadelight:binlang_shuye" },
+    { "item": "arecadelight:binlang_shuye" },
+    { "item": "arecadelight:shihui_fen" },
+    { "item": "arecadelight:shihui_fen" },
+    { "item": "minecraft:spider_eye" }
+  ],
+  "results": [
+    { "id": "arecadelight:pickled_daguo", "count": 2 }
+  ]
+}

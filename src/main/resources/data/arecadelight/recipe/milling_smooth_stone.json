@@ -1,0 +1,15 @@
+{
+  "type": "create:milling",
+  "ingredients": [
+    {
+      "item": "minecraft:smooth_stone"
+    }
+  ],
+  "results": [
+    {
+      "item": "arecadelight:shihui_fen",
+      "count": 2
+    }
+  ],
+  "processingTime": 150
+}

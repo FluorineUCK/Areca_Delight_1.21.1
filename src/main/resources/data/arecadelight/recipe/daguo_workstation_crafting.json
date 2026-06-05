@@ -1,0 +1,19 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    "DD",
+                    "##",
+                    "##"
+                ],
+    "key":  {
+                "D":  {
+                          "item":  "arecadelight:daguo"
+                      },
+                "#":  {
+                          "item":  "minecraft:oak_planks"
+                      }
+            },
+    "result":  {
+                   "id":  "arecadelight:daguo_workstation"
+               }
+}

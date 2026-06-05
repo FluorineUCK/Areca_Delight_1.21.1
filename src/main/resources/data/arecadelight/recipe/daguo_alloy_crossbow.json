@@ -1,0 +1,28 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    "IAI",
+                    "ZOZ",
+                    " S "
+                ],
+    "key":  {
+                "I":  {
+                          "item":  "arecadelight:binlang_zha_compressed_block"
+                      },
+                "A":  {
+                          "item":  "arecadelight:daguo_alloy_ingot"
+                      },
+                "O":  {
+                          "item":  "arecadelight:daguo_alloy_block"
+                      },
+                "Z":  {
+                          "item":  "arecadelight:binlang_shuye"
+                      },
+                "S":  {
+                          "item":  "arecadelight:yasuo_daguo"
+                      }
+            },
+    "result":  {
+                   "id":  "arecadelight:daguo_alloy_crossbow"
+               }
+}

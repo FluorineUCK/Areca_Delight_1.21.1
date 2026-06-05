@@ -1,0 +1,8 @@
+{
+  "type": "arecadelight:add_item",
+  "conditions": [
+    { "condition": "minecraft:entity_properties", "entity": "this", "predicate": { "type": "minecraft:enderman" } },
+    { "condition": "minecraft:random_chance", "chance": 0.3 }
+  ],
+  "item": { "id": "arecadelight:sanzhuang_hecheng_tianxia", "Count": 1 }
+}

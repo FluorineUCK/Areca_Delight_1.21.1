@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "arecadelight:block/binlang_shumiao"
+  }
+}

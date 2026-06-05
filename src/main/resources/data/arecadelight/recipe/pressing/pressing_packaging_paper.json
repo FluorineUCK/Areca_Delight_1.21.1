@@ -1,0 +1,10 @@
+{
+  "type": "create:pressing",
+  "ingredients": [
+    { "item": "arecadelight:binlang_shuye" },
+    { "item": "arecadelight:binlang_shuye" }
+  ],
+  "results": [
+    { "id": "arecadelight:packaging_paper" }
+  ]
+}

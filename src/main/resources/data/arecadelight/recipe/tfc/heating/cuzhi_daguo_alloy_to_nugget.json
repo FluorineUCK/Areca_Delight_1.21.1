@@ -1,0 +1,10 @@
+{
+  "type": "tfc:heating",
+  "ingredient": {
+    "item": "arecadelight:cuzhi_daguo_alloy"
+  },
+  "result_item": {
+    "item": "arecadelight:daguo_alloy_nugget"
+  },
+  "temperature": 450
+}

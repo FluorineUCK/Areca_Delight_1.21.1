@@ -1,0 +1,19 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    "CCC",
+                    "CCC",
+                    "BBB"
+                ],
+    "key":  {
+                "C":  {
+                          "item":  "arecadelight:cuzhi_daguo"
+                      },
+                "B":  {
+                          "item":  "minecraft:sweet_berries"
+                      }
+            },
+    "result":  {
+                   "id":  "arecadelight:unpacked_gouju_binlang"
+               }
+}

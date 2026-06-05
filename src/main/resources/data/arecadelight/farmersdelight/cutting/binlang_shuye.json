@@ -1,0 +1,21 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "arecadelight:binlang_shuye"
+    }
+  ],
+  "tool": {
+    "tag": "forge:tools/knives"
+  },
+  "result": [
+    {
+      "item": "minecraft:string",
+      "chance": 0.6
+    },
+    {
+      "item": "arecadelight:binlang_shuye",
+      "chance": 0.4
+    }
+  ]
+}

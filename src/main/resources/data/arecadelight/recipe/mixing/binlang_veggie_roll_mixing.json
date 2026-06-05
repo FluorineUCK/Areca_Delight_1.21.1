@@ -1,0 +1,12 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    [ { "item": "arecadelight:daguo" }, { "item": "arecadelight:cuzhi_daguo" } ],
+    { "tag": "c:crops/cabbage" },
+    [ { "tag": "c:crops/carrot" }, { "tag": "c:crops/onion" } ]
+  ],
+  "results": [
+    { "id": "arecadelight:binlang_veggie_roll" }
+  ],
+  "heatRequirement": "heated"
+}

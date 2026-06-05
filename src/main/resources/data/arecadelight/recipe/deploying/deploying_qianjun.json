@@ -1,0 +1,10 @@
+{
+  "type": "create:deploying",
+  "ingredients": [
+    { "item": "arecadelight:unwrapped_qianjun" },
+    { "item": "arecadelight:blazing_fiber_paper" }
+  ],
+  "results": [
+    { "id": "arecadelight:huiweiwang_qianjun" }
+  ]
+}

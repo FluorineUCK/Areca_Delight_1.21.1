@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": { "item": "arecadelight:nether_blazing_upgrade_smithing_template" },
+  "base": { "item": "arecadelight:ancient_essence_hoe" },
+  "addition": { "item": "arecadelight:nether_essence_ingot" },
+  "result": { "id": "arecadelight:nether_blazing_hoe" }
+}

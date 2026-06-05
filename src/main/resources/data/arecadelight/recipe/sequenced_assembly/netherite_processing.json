@@ -1,0 +1,82 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "arecadelight:nether_essence_ingot"
+  },
+  "results": [
+    {
+      "id": "minecraft:netherite_ingot",
+      "chance": 0.5
+    },
+    {
+      "id": "minecraft:netherite_scrap",
+      "count": 1,
+      "chance": 0.5
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "arecadelight:nether_essence_ingot"
+        },
+        {
+          "item": "arecadelight:blazing_powder"
+        }
+      ],
+      "results": [
+        {
+          "id": "arecadelight:nether_essence_ingot"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "arecadelight:nether_essence_ingot"
+        }
+      ],
+      "results": [
+        {
+          "id": "arecadelight:nether_essence_ingot"
+        }
+      ]
+    },
+    {
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "item": "arecadelight:nether_essence_ingot"
+        },
+        {
+          "type": "neoforge:single",
+          "amount": 500,
+          "fluid": "arecadelight:nether_blazing_fluid"
+        }
+      ],
+      "results": [
+        {
+          "id": "arecadelight:nether_essence_ingot"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "arecadelight:nether_essence_ingot"
+        }
+      ],
+      "results": [
+        {
+          "id": "arecadelight:nether_essence_ingot"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "arecadelight:nether_essence_ingot"
+  }
+}

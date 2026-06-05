@@ -1,0 +1,8 @@
+{
+  "type": "create:deploying",
+  "ingredients": [
+    { "item": "minecraft:stick" },
+    { "item": "arecadelight:golden_binlang" }
+  ],
+  "results": [ { "id": "arecadelight:golden_binlang_skewer" } ]
+}

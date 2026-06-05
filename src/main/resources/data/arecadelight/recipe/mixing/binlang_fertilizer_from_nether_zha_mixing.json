@@ -1,0 +1,18 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    { "item": "arecadelight:nether_binlang_zha" },
+    { "item": "arecadelight:nether_binlang_zha" },
+    { "item": "arecadelight:nether_binlang_zha" },
+    { "item": "arecadelight:nether_binlang_zha" },
+    { "item": "arecadelight:nether_binlang_zha" },
+    { "item": "arecadelight:nether_binlang_zha" },
+    { "item": "arecadelight:nether_red_fruit" }
+  ],
+  "results": [
+    {
+      "id": "arecadelight:binlang_fertilizer",
+      "count": 3
+    }
+  ]
+}

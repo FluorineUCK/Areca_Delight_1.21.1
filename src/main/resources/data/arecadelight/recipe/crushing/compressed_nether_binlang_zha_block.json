@@ -1,0 +1,26 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "arecadelight:compressed_nether_binlang_zha_block"
+    }
+  ],
+  "results": [
+    {
+      "id": "arecadelight:blazing_powder"
+    },
+    {
+      "id": "arecadelight:blazing_powder",
+      "chance": 0.86
+    },
+    {
+      "id": "arecadelight:nether_mixed_clump",
+      "chance": 0.25
+    },
+    {
+      "id": "minecraft:netherite_scrap",
+      "chance": 0.12
+    }
+  ],
+  "processingTime": 250
+}

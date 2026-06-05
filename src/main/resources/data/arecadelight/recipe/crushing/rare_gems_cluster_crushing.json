@@ -1,0 +1,14 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    { "item": "arecadelight:rare_gems_cluster" }
+  ],
+  "results": [
+    { "id": "minecraft:diamond", "count": 1 },
+    { "id": "minecraft:emerald", "count": 1 },
+    { "id": "minecraft:diamond", "chance": 0.6 },
+    { "id": "minecraft:emerald", "chance": 0.6 },
+    { "id": "minecraft:ancient_debris", "chance": 0.5 }
+  ],
+  "processingTime": 500
+}

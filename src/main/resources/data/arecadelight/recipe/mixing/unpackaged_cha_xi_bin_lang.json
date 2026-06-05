@@ -1,0 +1,17 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    { "item": "arecadelight:crude_ancient_binlang" },
+    { "item": "arecadelight:crude_ancient_binlang" },
+    { "item": "arecadelight:crude_ancient_binlang" },
+    { "item": "arecadelight:crude_ancient_binlang" },
+    { "item": "arecadelight:sculk_powder" },
+    { "item": "arecadelight:shihui_fen" },
+    { "item": "arecadelight:shihui_fen" },
+    { "item": "minecraft:dried_kelp_block" },
+    { "type": "neoforge:single", "amount": 250, "fluid": "arecadelight:binlang_oil" }
+  ],
+  "results": [
+    { "id": "arecadelight:unpacked_tea", "amount": 1 }
+  ]
+}

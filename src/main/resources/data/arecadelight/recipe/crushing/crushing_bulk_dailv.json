@@ -1,0 +1,22 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "arecadelight:bulk_dailv"
+    }
+  ],
+  "results": [
+    {
+      "id": "arecadelight:nether_binlang_zha"
+    },
+    {
+      "id": "minecraft:emerald",
+      "chance": 0.3
+    },
+    {
+      "id": "create:crushed_raw_zinc",
+      "chance": 0.3
+    }
+  ],
+  "processingTime": 250
+}

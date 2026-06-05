@@ -1,0 +1,37 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "arecadelight:bulk_zongheng"
+    }
+  ],
+  "results": [
+    {
+      "id": "arecadelight:nether_binlang_zha"
+    },
+    {
+      "id": "arecadelight:nether_essence",
+      "count": 2,
+      "chance": 0.4
+    },
+    {
+      "id": "minecraft:gold_ingot",
+      "count": 2,
+      "chance": 0.3
+    },
+    {
+      "id": "minecraft:emerald",
+      "count": 3,
+      "chance": 0.4
+    },
+    {
+      "id": "arecadelight:nether_mixed_clump",
+      "chance": 0.01
+    },
+    {
+      "id": "create:crushed_raw_gold",
+      "chance": 0.28
+    }
+  ],
+  "processingTime": 250
+}

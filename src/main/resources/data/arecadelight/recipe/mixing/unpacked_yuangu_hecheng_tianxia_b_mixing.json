@@ -1,0 +1,28 @@
+{
+  "type": "create:mixing",
+  "heat_requirement": "superheated",
+  "ingredients": [
+    { "item": "arecadelight:bulk_smoke" },
+    { "item": "arecadelight:bulk_smoke" },
+    { "item": "arecadelight:bulk_smoke" },
+    { "item": "arecadelight:bulk_smoke" },
+    { "item": "arecadelight:bulk_smoke" },
+    { "item": "arecadelight:bulk_smoke" },
+    { "item": "arecadelight:bulk_smoke" },
+    { "item": "arecadelight:bulk_smoke" },
+    { "item": "arecadelight:shihui_fen" },
+    { "item": "arecadelight:shihui_fen" },
+    { "item": "arecadelight:shihui_fen" },
+    { "item": "arecadelight:shihui_fen" },
+    { "item": "arecadelight:sculk_powder" },
+    { "item": "arecadelight:sculk_powder" },
+    { "item": "arecadelight:sculk_powder" },
+    { "item": "arecadelight:sculk_powder" },
+    { "item": "arecadelight:ancient_essence" },
+    { "item": "arecadelight:ancient_essence" },
+    { "type": "neoforge:single", "amount": 250, "fluid": "arecadelight:binlang_oil" }
+  ],
+  "results": [
+    { "id": "arecadelight:unpacked_yuangu_hecheng_tianxia_b", "amount": 1 }
+  ]
+}

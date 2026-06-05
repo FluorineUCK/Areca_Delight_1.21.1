@@ -1,0 +1,10 @@
+{
+  "type": "farmersdelight:cooking",
+  "ingredients": [
+    { "tag": "c:eggs" },
+    [ { "item": "arecadelight:daguo" }, { "item": "arecadelight:cuzhi_daguo" } ],
+    [ { "item": "arecadelight:daguo" }, { "item": "arecadelight:cuzhi_daguo" } ]
+  ],
+  "result": { "id": "arecadelight:binlang_fried_egg" },
+  "experience": 0.35, "cookingtime": 200
+}

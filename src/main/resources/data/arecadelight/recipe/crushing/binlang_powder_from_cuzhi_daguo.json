@@ -1,0 +1,9 @@
+{
+  "type": "create:crushing",
+  "ingredients": [ { "item": "arecadelight:cuzhi_daguo" } ],
+  "results": [
+    { "id": "arecadelight:binlang_powder" },
+    { "id": "arecadelight:binlang_powder", "chance": 0.3 }
+  ],
+  "processingTime": 100
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "arecadelight:item/unpacked_yuangu_hecheng_tianxia_b"
+  }
+}

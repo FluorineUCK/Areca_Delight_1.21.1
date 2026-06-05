@@ -1,0 +1,7 @@
+{
+  "type": "create:splashing",
+  "ingredients": [ { "item": "arecadelight:binlang_powder" } ],
+  "results": [ { "id": "arecadelight:binlang_dough" }
+  ],
+  "processingTime": 200
+}

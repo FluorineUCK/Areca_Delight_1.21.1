@@ -1,0 +1,20 @@
+{
+  "fluid": "arecadelight:nether_blazing_fluid",
+  "normal": {
+    "speed": 192.0,
+    "strength": 8192.0,
+    "burn_rate": 0.06
+  },
+  "modular": {
+    "speed": 192.0,
+    "strength": 12261.0,
+    "burn_rate": 0.06
+  },
+  "huge": {
+    "speed": 256.0,
+    "strength": 21504.0,
+    "burn_rate": 0.06
+  },
+  "sound_pitch": 1.4,
+  "burner_multiplier": 1.6
+}

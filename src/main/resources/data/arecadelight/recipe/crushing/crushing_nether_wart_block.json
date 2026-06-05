@@ -1,0 +1,19 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "minecraft:nether_wart_block"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:crimson_fungus",
+      "chance": 0.15
+    },
+    {
+      "id": "minecraft:nether_wart",
+      "chance": 0.05
+    }
+  ],
+  "processingTime": 150
+}

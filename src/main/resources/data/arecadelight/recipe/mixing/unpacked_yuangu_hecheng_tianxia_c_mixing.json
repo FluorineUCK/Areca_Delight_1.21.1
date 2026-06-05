@@ -1,0 +1,23 @@
+{
+  "type": "create:mixing",
+  "heat_requirement": "heated",
+  "ingredients": [
+    { "item": "arecadelight:bulk_reweiwang" },
+    { "item": "arecadelight:bulk_reweiwang" },
+    { "item": "arecadelight:bulk_reweiwang" },
+    { "item": "arecadelight:bulk_reweiwang" },
+    { "item": "arecadelight:bulk_reweiwang" },
+    { "item": "arecadelight:bulk_reweiwang" },
+    { "item": "arecadelight:shihui_fen" },
+    { "item": "arecadelight:shihui_fen" },
+    { "item": "arecadelight:shihui_fen" },
+    { "item": "arecadelight:shihui_fen" },
+    { "item": "arecadelight:sculk_powder" },
+    { "item": "arecadelight:sculk_powder" },
+    { "item": "arecadelight:sculk_powder" },
+    { "type": "neoforge:single", "amount": 250, "fluid": "arecadelight:binlang_oil" }
+  ],
+  "results": [
+    { "id": "arecadelight:unpacked_yuangu_hecheng_tianxia_c", "amount": 1 }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "type": "create:deploying",
+  "ingredients": [
+    { "item": "arecadelight:unpacked_daguo_5000" },
+    { "item": "arecadelight:packaging_paper" }
+  ],
+  "results": [{ "id": "arecadelight:daguo_5000_bag" }]
+}

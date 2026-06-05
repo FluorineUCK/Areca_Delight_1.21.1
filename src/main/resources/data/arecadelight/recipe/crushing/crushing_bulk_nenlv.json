@@ -1,0 +1,22 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "arecadelight:bulk_nenlv"
+    }
+  ],
+  "results": [
+    {
+      "id": "arecadelight:nether_binlang_zha"
+    },
+    {
+      "id": "minecraft:emerald",
+      "chance": 0.25
+    },
+    {
+      "id": "create:crushed_raw_copper",
+      "chance": 0.35
+    }
+  ],
+  "processingTime": 250
+}

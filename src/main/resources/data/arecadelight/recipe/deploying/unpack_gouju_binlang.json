@@ -1,0 +1,11 @@
+{
+  "type": "create:deploying",
+  "ingredients": [
+    { "item": "arecadelight:gouju_binlang" },
+    { "tag": "minecraft:axes" }
+  ],
+  "results": [
+    { "id": "arecadelight:sanzhuang_gouju_binlang", "count": 6 }
+  ],
+  "keepHeldItem": true
+}

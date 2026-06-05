@@ -1,0 +1,15 @@
+{
+  "type": "create:crushing",
+  "ingredients": [{ "item": "arecadelight:sanzhuang_5000" }],
+  "results": [
+    { "id": "arecadelight:binlang_zha" },
+    { "id": "arecadelight:binlang_zha", "chance": 0.8 },
+    { "id": "minecraft:gold_ingot", "chance": 0.35 },
+    { "id": "minecraft:ghast_tear", "chance": 0.05 },
+    { "id": "arecadelight:daguo_alloy_ingot", "chance": 0.01 },
+    { "id": "arecadelight:daguo_alloy_nugget", "chance": 0.05 },
+    { "id": "create:zinc_nugget", "chance": 0.45 },
+    { "id": "minecraft:netherite_scrap", "chance": 0.1 }
+  ],
+  "processingTime": 500
+}

@@ -1,0 +1,10 @@
+{
+  "type": "create:deploying",
+  "ingredients": [
+    { "item": "arecadelight:compressed_ancient_zha" },
+    { "item": "arecadelight:ancient_essence_ingot" }
+  ],
+  "results": [
+    { "id": "create:brass_casing", "count": 16 }
+  ]
+}

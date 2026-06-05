@@ -1,0 +1,8 @@
+{
+  "type": "create:filling",
+  "ingredients": [
+    { "item": "arecadelight:ancient_binlang" },
+    { "type": "neoforge:single", "amount": 100, "fluid": "arecadelight:binlang_oil" }
+  ],
+  "results": [ { "id": "arecadelight:crude_ancient_binlang" } ]
+}

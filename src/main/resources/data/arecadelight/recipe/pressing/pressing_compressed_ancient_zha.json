@@ -1,0 +1,5 @@
+{
+  "type": "create:pressing",
+  "ingredients": [{ "item": "arecadelight:ancient_binlang_zha" }],
+  "results": [{ "id": "arecadelight:processed_ancient_binlang_zha" }]
+}

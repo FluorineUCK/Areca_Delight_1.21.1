@@ -1,0 +1,31 @@
+{
+    "type":  "minecraft:crafting_shapeless",
+    "ingredients":  [
+                        {
+                            "item":  "arecadelight:binlang_shuye"
+                        },
+                        {
+                            "item":  "arecadelight:ancient_daguo"
+                        },
+                        [
+                            {
+                                "item":  "minecraft:bone_meal"
+                            },
+                            {
+                                "item":  "arecadelight:shihui_fen"
+                            }
+                        ],
+                        [
+                            {
+                                "item":  "minecraft:bone_meal"
+                            },
+                            {
+                                "item":  "arecadelight:shihui_fen"
+                            }
+                        ]
+                    ],
+    "result":  {
+                   "count":  2,
+                   "id":  "arecadelight:simple_ancient_daguo"
+               }
+}

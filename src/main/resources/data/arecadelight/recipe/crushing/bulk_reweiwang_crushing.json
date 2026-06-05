@@ -1,0 +1,12 @@
+{
+  "type": "create:crushing",
+  "ingredients": [ { "item": "arecadelight:bulk_reweiwang" } ],
+  "results": [
+    { "id": "arecadelight:ancient_binlang_zha" },
+    { "id": "arecadelight:ancient_binlang_zha", "chance": 0.45 },
+    { "id": "create:copper_nugget", "count": 2, "chance": 0.5 },
+    { "id": "minecraft:redstone", "count": 3, "chance": 0.3 },
+    { "id": "arecadelight:mixed_ancient_debris", "chance": 0.35 }
+  ],
+  "processingTime": 300
+}

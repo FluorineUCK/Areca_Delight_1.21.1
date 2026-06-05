@@ -1,0 +1,12 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    [ { "item": "arecadelight:daguo" }, { "item": "arecadelight:cuzhi_daguo" } ],
+    [ { "item": "arecadelight:daguo" }, { "item": "arecadelight:cuzhi_daguo" } ],
+    { "item": "farmersdelight:onion" },
+    { "item": "minecraft:nether_wart" },
+    { "item": "minecraft:bowl" }
+  ],
+  "results": [ { "id": "arecadelight:stir_fried_binlang_with_chili" } ],
+  "heatRequirement": "heated"
+}

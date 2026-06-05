@@ -1,0 +1,22 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    "CZC",
+                    " S ",
+                    " S "
+                ],
+    "key":  {
+                "C":  {
+                          "item":  "arecadelight:yasuo_daguo"
+                      },
+                "Z":  {
+                          "item":  "arecadelight:binlang_zha_compressed_block"
+                      },
+                "S":  {
+                          "item":  "arecadelight:binlang_log"
+                      }
+            },
+    "result":  {
+                   "id":  "arecadelight:compressed_binlang_pickaxe"
+               }
+}

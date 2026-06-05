@@ -1,0 +1,15 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    "BB",
+                    "BB"
+                ],
+    "key":  {
+                "B":  {
+                          "item":  "arecadelight:binlang_zha_compressed_block"
+                      }
+            },
+    "result":  {
+                   "id":  "arecadelight:crude_daguo_alloy"
+               }
+}

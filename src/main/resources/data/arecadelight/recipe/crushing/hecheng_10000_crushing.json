@@ -1,0 +1,13 @@
+{
+  "type": "create:crushing",
+  "ingredients": [ { "item": "arecadelight:sanzhuang_hecheng_10000" } ],
+  "results": [
+    { "id": "arecadelight:binlang_zha" },
+    { "id": "arecadelight:binlang_zha", "chance": 0.6 },
+    { "id": "minecraft:netherite_scrap", "chance": 0.3 },
+    { "id": "arecadelight:daguo_alloy_nugget", "chance": 0.2 },
+    { "id": "arecadelight:daguo_alloy_ingot", "chance": 0.1 },
+    { "id": "minecraft:nether_star", "chance": 0.005 }
+  ],
+  "processingTime": 250
+}
