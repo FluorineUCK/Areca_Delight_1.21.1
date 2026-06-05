@@ -17,7 +17,7 @@ public class AncientAncientEssenceItem extends Item {
 
     @Override
     public void appendHoverText(ItemStack stack, @Nullable TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
-        tooltip.add(Component.literal("不断飘出远古的气息...").withStyle(ChatFormatting.AQUA));
+        tooltip.add(Component.translatable("tooltip.arecadelight.ancient_breath").withStyle(ChatFormatting.AQUA));
         super.appendHoverText(stack, context, tooltip, flag);
     }
 }

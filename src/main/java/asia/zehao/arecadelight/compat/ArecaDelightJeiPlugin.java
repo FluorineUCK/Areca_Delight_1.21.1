@@ -35,12 +35,12 @@ public class ArecaDelightJeiPlugin implements IModPlugin {
         registration.addIngredientInfo(
                 new ItemStack(ModItems.BINLANG_ZHA.get()),
                 VanillaTypes.ITEM_STACK,
-                Component.literal("槟榔渣 - 劈开槟榔后的残渣")
+                Component.translatable("tooltip.arecadelight.jei.binlang_zha_short")
         );
         registration.addIngredientInfo(
                 new ItemStack(ModItems.QING_BINLANG.get()),
                 VanillaTypes.ITEM_STACK,
-                Component.literal("青槟榔 - 可烧制成槟榔")
+                Component.translatable("tooltip.arecadelight.jei.qing_binlang_short")
         );
     }
 

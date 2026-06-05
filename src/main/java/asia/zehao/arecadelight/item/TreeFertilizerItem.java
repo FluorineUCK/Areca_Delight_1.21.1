@@ -52,7 +52,7 @@ public class TreeFertilizerItem extends Item {
 
     @Override
     public void appendHoverText(ItemStack stack, @Nullable TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
-        tooltip.add(Component.literal("神奇的槟榔肥料，可以催熟槟榔树").withStyle(ChatFormatting.GREEN));
+        tooltip.add(Component.translatable("tooltip.arecadelight.binlang_fertilizer").withStyle(ChatFormatting.GREEN));
         super.appendHoverText(stack, context, tooltip, flag);
     }
 }

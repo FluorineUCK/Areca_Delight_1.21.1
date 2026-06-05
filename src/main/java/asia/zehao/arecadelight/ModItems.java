@@ -94,7 +94,7 @@ public class ModItems {
             () -> new Item(new Item.Properties().rarity(Rarity.RARE)) {
                 @Override
                 public void appendHoverText(ItemStack stack, @Nullable TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
-                    tooltip.add(Component.literal("利用特殊技术复现出来的古代大果").withStyle(ChatFormatting.AQUA));
+                    tooltip.add(Component.translatable("tooltip.arecadelight.recreated_ancient_daguo").withStyle(ChatFormatting.AQUA));
                 }
             });
 
@@ -102,7 +102,7 @@ public class ModItems {
             () -> new Item(new Item.Properties().rarity(Rarity.RARE)) {
                 @Override
                 public void appendHoverText(ItemStack stack, @Nullable TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
-                    tooltip.add(Component.literal("利用特殊技术复现出来的古代大果").withStyle(ChatFormatting.AQUA));
+                    tooltip.add(Component.translatable("tooltip.arecadelight.recreated_ancient_daguo").withStyle(ChatFormatting.AQUA));
                 }
             });
 
@@ -110,7 +110,7 @@ public class ModItems {
             () -> new Item(new Item.Properties().rarity(Rarity.RARE)) {
                 @Override
                 public void appendHoverText(ItemStack stack, @Nullable TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
-                    tooltip.add(Component.literal("利用特殊技术复现出来的古代大果").withStyle(ChatFormatting.AQUA));
+                    tooltip.add(Component.translatable("tooltip.arecadelight.recreated_ancient_daguo").withStyle(ChatFormatting.AQUA));
                 }
             });
 
@@ -118,14 +118,14 @@ public class ModItems {
             () -> new Item(new Item.Properties().rarity(Rarity.RARE)) {
                 @Override
                 public void appendHoverText(ItemStack stack, @Nullable TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
-                    tooltip.add(Component.literal("利用特殊技术复现出来的古代大果").withStyle(ChatFormatting.AQUA));
+                    tooltip.add(Component.translatable("tooltip.arecadelight.recreated_ancient_daguo").withStyle(ChatFormatting.AQUA));
                 }
             });
     public static final DeferredItem<Item> PACK_YUANGU_HECHENG_TIANXIA_C = ITEMS.register("pack_yuangu_hecheng_tianxia_c",
             () -> new Item(new Item.Properties().rarity(Rarity.EPIC)) {
                 @Override
                 public void appendHoverText(ItemStack stack, @Nullable TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
-                    tooltip.add(Component.literal("利用特殊技术复现出来的古代大果").withStyle(ChatFormatting.AQUA));
+                    tooltip.add(Component.translatable("tooltip.arecadelight.recreated_ancient_daguo").withStyle(ChatFormatting.AQUA));
                 }
             });
 
@@ -133,7 +133,7 @@ public class ModItems {
             () -> new Item(new Item.Properties().rarity(Rarity.EPIC)) {
                 @Override
                 public void appendHoverText(ItemStack stack, @Nullable TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
-                    tooltip.add(Component.literal("利用特殊技术复现出来的古代大果").withStyle(ChatFormatting.AQUA));
+                    tooltip.add(Component.translatable("tooltip.arecadelight.recreated_ancient_daguo").withStyle(ChatFormatting.AQUA));
                 }
             });
 
@@ -141,7 +141,7 @@ public class ModItems {
             () -> new Item(new Item.Properties().rarity(Rarity.EPIC)) {
                 @Override
                 public void appendHoverText(ItemStack stack, @Nullable TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
-                    tooltip.add(Component.literal("利用特殊技术复现出来的古代大果").withStyle(ChatFormatting.AQUA));
+                    tooltip.add(Component.translatable("tooltip.arecadelight.recreated_ancient_daguo").withStyle(ChatFormatting.AQUA));
                 }
             });
 
@@ -149,7 +149,7 @@ public class ModItems {
             () -> new Item(new Item.Properties().rarity(Rarity.EPIC)) {
                 @Override
                 public void appendHoverText(ItemStack stack, @Nullable TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
-                    tooltip.add(Component.literal("利用特殊技术复现出来的古代大果").withStyle(ChatFormatting.AQUA));
+                    tooltip.add(Component.translatable("tooltip.arecadelight.recreated_ancient_daguo").withStyle(ChatFormatting.AQUA));
                 }
             });
 
@@ -459,7 +459,7 @@ public class ModItems {
                     return super.getName(stack).copy().withStyle(ChatFormatting.BLUE);}
                 @Override
                 public void appendHoverText(ItemStack stack, @Nullable TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
-                    tooltip.add(Component.literal("槟榔渣压缩制成的熔炉，放下后无法回收")
+                    tooltip.add(Component.translatable("tooltip.arecadelight.compressed_residue_furnace")
                             .withStyle(ChatFormatting.GREEN));
                     super.appendHoverText(stack, context, tooltip, flag);}});
     public static final DeferredItem<BlockItem> ANCIENT_DAGUO = ITEMS.register("ancient_daguo",
@@ -476,7 +476,7 @@ public class ModItems {
             () -> new BlockItem(ModBlocks.ANCIENT_ESSENCE_BLOCK.get(), new Item.Properties().rarity(Rarity.EPIC)) {
                 @Override
                 public void appendHoverText(ItemStack stack, @Nullable TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
-                    tooltip.add(Component.literal("不断飘出远古的气息...").withStyle(ChatFormatting.AQUA));
+                    tooltip.add(Component.translatable("tooltip.arecadelight.ancient_breath").withStyle(ChatFormatting.AQUA));
                     super.appendHoverText(stack, context, tooltip, flag);
                 }
             });
@@ -486,7 +486,7 @@ public class ModItems {
             () -> new Item(new Item.Properties().rarity(Rarity.EPIC)) {
                 @Override
                 public void appendHoverText(ItemStack stack, @Nullable TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
-                    tooltip.add(Component.literal("大果里的精华都在这里了").withStyle(ChatFormatting.BLUE));
+                    tooltip.add(Component.translatable("tooltip.arecadelight.daguo_essence_concentrated").withStyle(ChatFormatting.BLUE));
                 }
             });
 
@@ -494,7 +494,7 @@ public class ModItems {
             () -> new Item(new Item.Properties().rarity(Rarity.EPIC)) {
                 @Override
                 public void appendHoverText(ItemStack stack, @Nullable TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
-                    tooltip.add(Component.literal("大果里的精华都在这里了").withStyle(ChatFormatting.BLUE));
+                    tooltip.add(Component.translatable("tooltip.arecadelight.daguo_essence_concentrated").withStyle(ChatFormatting.BLUE));
                 }
             });
 
@@ -502,7 +502,7 @@ public class ModItems {
             () -> new BlockItem(ModBlocks.DAGUO_ALLOY_BLOCK.get(), new Item.Properties().rarity(Rarity.EPIC)) {
                 @Override
                 public void appendHoverText(ItemStack stack, @Nullable TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
-                    tooltip.add(Component.literal("大果里的精华都在这里了").withStyle(ChatFormatting.BLUE));
+                    tooltip.add(Component.translatable("tooltip.arecadelight.daguo_essence_concentrated").withStyle(ChatFormatting.BLUE));
                 }
             });
 
@@ -510,7 +510,7 @@ public class ModItems {
             () -> new Item(new Item.Properties().food(new FoodProperties.Builder().nutrition(1).saturationModifier(0.1f).alwaysEdible().build())) {
                 @Override
                 public void appendHoverText(ItemStack stack, @Nullable TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
-                    tooltip.add(Component.literal("你真要吃这沾满灰尘毛毛糙糙的地果？").withStyle(ChatFormatting.DARK_PURPLE));
+                    tooltip.add(Component.translatable("tooltip.arecadelight.dusty_ground_fruit").withStyle(ChatFormatting.DARK_PURPLE));
                 }
             });
 
@@ -518,7 +518,7 @@ public class ModItems {
             () -> new Item(new Item.Properties()) {
                 @Override
                 public void appendHoverText(ItemStack stack, @Nullable TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
-                    tooltip.add(Component.literal("你感觉你能从上面的灰尘里提取出来什么东西").withStyle(ChatFormatting.DARK_PURPLE));
+                    tooltip.add(Component.translatable("tooltip.arecadelight.dust_extract_hint").withStyle(ChatFormatting.DARK_PURPLE));
                 }
             });
 
@@ -526,7 +526,7 @@ public class ModItems {
             () -> new Item(new Item.Properties().rarity(Rarity.EPIC)) {
                 @Override
                 public void appendHoverText(ItemStack stack, @Nullable TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
-                    tooltip.add(Component.literal("§b希望你不是用嘴嚼出这个东西的owo"));
+                    tooltip.add(Component.translatable("tooltip.arecadelight.compressed_binlang_cluster"));
                 }
             });
     public static final DeferredItem<Item> BINLANG_APPLE = ITEMS.register("binlang_apple",
@@ -581,7 +581,7 @@ public class ModItems {
             () -> new SwordItem(ModTiers.DAGUO_ALLOY, new Item.Properties().rarity(Rarity.RARE).attributes(SwordItem.createAttributes(ModTiers.DAGUO_ALLOY, 5, -2.4F))) {
                 @Override
                 public void appendHoverText(ItemStack stack, @Nullable TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
-                    tooltip.add(Component.literal("融合了科技与槟榔力量的锋利刀刃").withStyle(ChatFormatting.GOLD));
+                    tooltip.add(Component.translatable("tooltip.arecadelight.compressed_binlang_sword").withStyle(ChatFormatting.GOLD));
                     super.appendHoverText(stack, context, tooltip, flag);
                 }
             });
@@ -589,7 +589,7 @@ public class ModItems {
             () -> new AxeItem(ModTiers.COMPRESSED_BINLANG, new Item.Properties().attributes(AxeItem.createAttributes(ModTiers.COMPRESSED_BINLANG, 6.0F, -3.1F))) {
                 @Override
                 public void appendHoverText(ItemStack stack, @Nullable TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
-                    tooltip.add(Component.literal("极其耐用的斧头，带有淡淡的槟榔香").withStyle(ChatFormatting.GRAY));
+                    tooltip.add(Component.translatable("tooltip.arecadelight.compressed_binlang_axe").withStyle(ChatFormatting.GRAY));
                     super.appendHoverText(stack, context, tooltip, flag);
                 }
             });
@@ -619,10 +619,10 @@ public class ModItems {
             () -> new Item(new Item.Properties().rarity(Rarity.EPIC)) {
                 @Override
                 public void appendHoverText(ItemStack stack, @Nullable TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
-                    tooltip.add(Component.literal("锻造模板").withStyle(ChatFormatting.GRAY));
+                    tooltip.add(Component.translatable("tooltip.arecadelight.smithing_template").withStyle(ChatFormatting.GRAY));
                     tooltip.add(Component.empty());
-                    tooltip.add(Component.literal("大果合金强化").withStyle(ChatFormatting.GRAY));
-                    tooltip.add(Component.literal(" 远古精华锭").withStyle(ChatFormatting.AQUA));
+                    tooltip.add(Component.translatable("tooltip.arecadelight.daguo_alloy_upgrade").withStyle(ChatFormatting.GRAY));
+                    tooltip.add(Component.translatable("tooltip.arecadelight.ancient_essence_ingot_input").withStyle(ChatFormatting.AQUA));
                     super.appendHoverText(stack, context, tooltip, flag);}});
     public static final DeferredItem<SwordItem> ANCIENT_ESSENCE_SWORD = ITEMS.register("ancient_essence_sword",
             () -> new SwordItem(ModTiers.ANCIENT_ESSENCE, new Item.Properties().rarity(Rarity.EPIC).attributes(SwordItem.createAttributes(ModTiers.ANCIENT_ESSENCE, 7, -2.4F))) {
@@ -663,7 +663,7 @@ public class ModItems {
             () -> new DaguoCrossbowItem(new Item.Properties().durability(465).rarity(Rarity.EPIC)) {
                 @Override
                 public void appendHoverText(ItemStack stack, @Nullable TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
-                    tooltip.add(Component.literal("可一次性装填三发箭矢！").withStyle(ChatFormatting.BLUE));
+                    tooltip.add(Component.translatable("tooltip.arecadelight.triple_shot_crossbow").withStyle(ChatFormatting.BLUE));
                     super.appendHoverText(stack, context, tooltip, flag);
                 }
                 @Override
@@ -676,7 +676,7 @@ public class ModItems {
                     return super.getName(stack).copy().withStyle(ChatFormatting.AQUA);}
                 @Override
                 public void appendHoverText(ItemStack stack, @Nullable TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
-                    tooltip.add(Component.literal("这种神奇的箭矢和专属武器配合可以发挥出最大作用！")
+                    tooltip.add(Component.translatable("tooltip.arecadelight.compressed_daguo_arrow")
                             .withStyle(ChatFormatting.LIGHT_PURPLE));
                     super.appendHoverText(stack, context, tooltip, flag);}});
 
@@ -997,7 +997,7 @@ public static final Rarity BROWN_RARITY = Rarity.UNCOMMON;
                     return super.getName(stack).copy().withStyle(ChatFormatting.LIGHT_PURPLE);}
                 @Override
                 public void appendHoverText(ItemStack stack, @Nullable TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
-                    tooltip.add(Component.literal("来自下界的果子，无法在松软的泥土上生长")
+                    tooltip.add(Component.translatable("tooltip.arecadelight.nether_red_fruit")
                             .withStyle(ChatFormatting.AQUA));}});
     public static final DeferredItem<Item> NETHER_ESSENCE = ITEMS.register("nether_essence",
             () -> new Item(new Item.Properties().rarity(Rarity.RARE)) {
@@ -1006,7 +1006,7 @@ public static final Rarity BROWN_RARITY = Rarity.UNCOMMON;
                     return super.getName(stack).copy().withStyle(ChatFormatting.LIGHT_PURPLE);}
                 @Override
                 public void appendHoverText(ItemStack stack, @Nullable TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
-                    tooltip.add(Component.literal("来自下界的精华，上面的纹路仿佛熔岩一样滚烫")
+                    tooltip.add(Component.translatable("tooltip.arecadelight.nether_essence")
                             .withStyle(ChatFormatting.AQUA));}});
     public static final DeferredItem<Item> NETHER_ESSENCE_BLOCK_ITEM = ITEMS.register("nether_essence_block",
             () -> new BlockItem(ModBlocks.NETHER_ESSENCE_BLOCK.get(), new Item.Properties().rarity(Rarity.RARE)) {
@@ -1015,7 +1015,7 @@ public static final Rarity BROWN_RARITY = Rarity.UNCOMMON;
                     return super.getName(stack).copy().withStyle(ChatFormatting.LIGHT_PURPLE);}
                 @Override
                 public void appendHoverText(ItemStack stack, @Nullable TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
-                    tooltip.add(Component.literal("来自下界的精华，上面的纹路仿佛熔岩一样滚烫")
+                    tooltip.add(Component.translatable("tooltip.arecadelight.nether_essence")
                             .withStyle(ChatFormatting.AQUA));}});
     public static final DeferredItem<Item> NETHER_ESSENCE_INGOT = ITEMS.register("nether_essence_ingot",
             () -> new Item(new Item.Properties().rarity(Rarity.RARE)) {
@@ -1024,7 +1024,7 @@ public static final Rarity BROWN_RARITY = Rarity.UNCOMMON;
                     return super.getName(stack).copy().withStyle(ChatFormatting.LIGHT_PURPLE);}
                 @Override
                 public void appendHoverText(ItemStack stack, @Nullable TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
-                    tooltip.add(Component.literal("来自下界的精华，上面的纹路仿佛熔岩一样滚烫")
+                    tooltip.add(Component.translatable("tooltip.arecadelight.nether_essence")
                             .withStyle(ChatFormatting.AQUA));}});
     public static final DeferredItem<Item> ROASTED_NETHER_FRUIT = ITEMS.register("roasted_nether_fruit",
             () -> new Item(purpleItem()));
@@ -1072,13 +1072,13 @@ public static final Rarity BROWN_RARITY = Rarity.UNCOMMON;
                             player.drop(new ItemStack(Items.GLASS_BOTTLE), false);}}return stack;}
                 @Override
                 public void appendHoverText(ItemStack stack, @Nullable TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
-                    tooltip.add(Component.literal("瓶内翻涌着和岩浆一样的液体，会有生物喜欢这款酒的，没做好准备最好不要喝...")
+                    tooltip.add(Component.translatable("tooltip.arecadelight.nether_blazing_wine")
                             .withStyle(ChatFormatting.AQUA));}});
     public static final DeferredItem<Item> BLAZING_FIBER_PAPER = ITEMS.register("blazing_fiber_paper",
             () -> new Item(new Item.Properties()) {
                 @Override
                 public void appendHoverText(ItemStack stack, @Nullable TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
-                    tooltip.add(Component.literal("经过炽焰流体浸泡而来，可以包裹下界产出的特殊大果")
+                    tooltip.add(Component.translatable("tooltip.arecadelight.blazing_fiber_paper")
                             .withStyle(net.minecraft.ChatFormatting.GREEN));}});
     public static final DeferredItem<Item> NETHER_MIXED_CLUMP = ITEMS.register("nether_mixed_clump",
             () -> new Item(new Item.Properties()) {
@@ -1087,7 +1087,7 @@ public static final Rarity BROWN_RARITY = Rarity.UNCOMMON;
                     return Component.translatable(this.getDescriptionId()).withStyle(ChatFormatting.LIGHT_PURPLE);}
                 @Override
                 public void appendHoverText(ItemStack stack, @Nullable TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
-                    tooltip.add(Component.literal("混合的团块，烧炼后可以提炼出下界的精华金属")
+                    tooltip.add(Component.translatable("tooltip.arecadelight.nether_mixed_clump")
                             .withStyle(ChatFormatting.AQUA));}});
     public static final DeferredItem<Item> COMPRESSED_NETHER_BINLANG_ZHA_BLOCK_ITEM = ITEMS.register("compressed_nether_binlang_zha_block",
             () -> new BlockItem(ModBlocks.COMPRESSED_NETHER_BINLANG_ZHA_BLOCK.get(), purpleItem()));
@@ -1107,7 +1107,7 @@ public static final Rarity BROWN_RARITY = Rarity.UNCOMMON;
     public static final DeferredItem<Item> HUIWEIWANG_LONGXING = ITEMS.register("huiweiwang_longxing", () -> new Item(new Item.Properties().rarity(Rarity.EPIC)) {
         @Override public boolean isFoil(ItemStack stack) { return true; }
         @Override public void appendHoverText(ItemStack stack, @Nullable TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
-            tooltip.add(Component.translatable("").withStyle(net.minecraft.ChatFormatting.AQUA).withStyle(net.minecraft.ChatFormatting.ITALIC));super.appendHoverText(stack, context, tooltip, flag);}});
+            tooltip.add(Component.translatable("tooltip.arecadelight.huiweiwang_longxing").withStyle(net.minecraft.ChatFormatting.AQUA).withStyle(net.minecraft.ChatFormatting.ITALIC));super.appendHoverText(stack, context, tooltip, flag);}});
     public static final DeferredItem<Item> UNWRAPPED_XINGHUANG = ITEMS.register("unwrapped_xinghuang", () -> new Item(greenItem()));
     public static final DeferredItem<Item> UNWRAPPED_NENLV = ITEMS.register("unwrapped_nenlv", () -> new Item(greenItem()));
     public static final DeferredItem<Item> UNWRAPPED_LIANGHUANG = ITEMS.register("unwrapped_lianghuang", () -> new Item(greenItem()));
@@ -1137,11 +1137,11 @@ public static final Rarity BROWN_RARITY = Rarity.UNCOMMON;
             () -> new Item(new Item.Properties().rarity(Rarity.EPIC).food(new FoodProperties.Builder().nutrition(5).saturationModifier(0.5f).alwaysEdible().build())) {
                 @Override public boolean isFoil(ItemStack stack) { return true; }
                 @Override public void appendHoverText(ItemStack stack, @Nullable TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
-                    tooltip.add(Component.translatable("").withStyle(net.minecraft.ChatFormatting.AQUA).withStyle(net.minecraft.ChatFormatting.ITALIC));super.appendHoverText(stack, context, tooltip, flag);}});
+                    tooltip.add(Component.translatable("tooltip.arecadelight.huiweiwang_longxing").withStyle(net.minecraft.ChatFormatting.AQUA).withStyle(net.minecraft.ChatFormatting.ITALIC));super.appendHoverText(stack, context, tooltip, flag);}});
     public static final DeferredItem<Item> MOLTEN_HEART = ITEMS.register("molten_heart", () -> new Item(new Item.Properties().rarity(Rarity.EPIC).fireResistant()) {
         @Override
         public void appendHoverText(ItemStack stack, @Nullable TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
-            tooltip.add(Component.translatable("")
+            tooltip.add(Component.translatable("tooltip.arecadelight.molten_heart")
                     .withStyle(net.minecraft.ChatFormatting.AQUA));super.appendHoverText(stack, context, tooltip, flag);}
         @Override
         public net.minecraft.network.chat.Component getName(ItemStack stack) {
@@ -1151,10 +1151,10 @@ public static final Rarity BROWN_RARITY = Rarity.UNCOMMON;
             () -> new Item(new Item.Properties().rarity(Rarity.EPIC)) {
                 @Override
                 public void appendHoverText(ItemStack stack, @Nullable TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
-                    tooltip.add(Component.literal("锻造模板").withStyle(ChatFormatting.GRAY));
+                    tooltip.add(Component.translatable("tooltip.arecadelight.smithing_template").withStyle(ChatFormatting.GRAY));
                     tooltip.add(Component.empty());
-                    tooltip.add(Component.literal("远古精华强化").withStyle(ChatFormatting.GRAY));
-                    tooltip.add(Component.literal("下界精华锭").withStyle(ChatFormatting.AQUA));
+                    tooltip.add(Component.translatable("tooltip.arecadelight.ancient_essence_upgrade").withStyle(ChatFormatting.GRAY));
+                    tooltip.add(Component.translatable("tooltip.arecadelight.nether_essence_ingot_input").withStyle(ChatFormatting.AQUA));
                     super.appendHoverText(stack, context, tooltip, flag);
                 }
             });
@@ -1163,7 +1163,7 @@ public static final Rarity BROWN_RARITY = Rarity.UNCOMMON;
                 @Override public Component getName(ItemStack stack) { return super.getName(stack).copy().withStyle(ChatFormatting.DARK_PURPLE); }
                 @Override
                 public void appendHoverText(ItemStack stack, @Nullable TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
-                    tooltip.add(Component.literal("下界精华制成的装备，拥有极其强大的性能。").withStyle(ChatFormatting.AQUA)); }
+                    tooltip.add(Component.translatable("tooltip.arecadelight.nether_blazing_equipment").withStyle(ChatFormatting.AQUA)); }
                 @Override public void inventoryTick(ItemStack stack, Level level, Entity entity, int slot, boolean selected) {
                     if (!level.isClientSide && selected && entity instanceof LivingEntity living) {
                         living.addEffect(new MobEffectInstance(MobEffects.DIG_SPEED, 40, 1, true, false, true));
@@ -1174,7 +1174,7 @@ public static final Rarity BROWN_RARITY = Rarity.UNCOMMON;
             () -> new PickaxeItem(ModTiers.NETHER_BLAZING, new Item.Properties().rarity(Rarity.EPIC).fireResistant()) {
                 @Override public Component getName(ItemStack stack) { return super.getName(stack).copy().withStyle(ChatFormatting.DARK_PURPLE); }
                 @Override public void appendHoverText(ItemStack stack, @Nullable TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
-                    tooltip.add(Component.literal("下界精华制成的装备，拥有极其强大的性能。").withStyle(ChatFormatting.AQUA)); }
+                    tooltip.add(Component.translatable("tooltip.arecadelight.nether_blazing_equipment").withStyle(ChatFormatting.AQUA)); }
                 @Override public void inventoryTick(ItemStack stack, Level level, Entity entity, int slot, boolean selected) {
                     if (!level.isClientSide && selected && entity instanceof LivingEntity living) {
                         living.addEffect(new MobEffectInstance(MobEffects.DIG_SPEED, 40, 1, true, false, true));
@@ -1185,7 +1185,7 @@ public static final Rarity BROWN_RARITY = Rarity.UNCOMMON;
             () -> new AxeItem(ModTiers.NETHER_BLAZING, new Item.Properties().rarity(Rarity.EPIC).fireResistant()) {
                 @Override public Component getName(ItemStack stack) { return super.getName(stack).copy().withStyle(ChatFormatting.DARK_PURPLE); }
                 @Override public void appendHoverText(ItemStack stack, @Nullable TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
-                    tooltip.add(Component.literal("下界精华制成的装备，拥有极其强大的性能。").withStyle(ChatFormatting.AQUA)); }
+                    tooltip.add(Component.translatable("tooltip.arecadelight.nether_blazing_equipment").withStyle(ChatFormatting.AQUA)); }
                 @Override public void inventoryTick(ItemStack stack, Level level, Entity entity, int slot, boolean selected) {
                     if (!level.isClientSide && selected && entity instanceof LivingEntity living) {
                         living.addEffect(new MobEffectInstance(MobEffects.DIG_SPEED, 40, 1, true, false, true));
@@ -1196,7 +1196,7 @@ public static final Rarity BROWN_RARITY = Rarity.UNCOMMON;
             () -> new ShovelItem(ModTiers.NETHER_BLAZING, new Item.Properties().rarity(Rarity.EPIC).fireResistant()) {
                 @Override public Component getName(ItemStack stack) { return super.getName(stack).copy().withStyle(ChatFormatting.DARK_PURPLE); }
                 @Override public void appendHoverText(ItemStack stack, @Nullable TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
-                    tooltip.add(Component.literal("下界精华制成的装备，拥有极其强大的性能。").withStyle(ChatFormatting.AQUA)); }
+                    tooltip.add(Component.translatable("tooltip.arecadelight.nether_blazing_equipment").withStyle(ChatFormatting.AQUA)); }
                 @Override public void inventoryTick(ItemStack stack, Level level, Entity entity, int slot, boolean selected) {
                     if (!level.isClientSide && selected && entity instanceof LivingEntity living) {
                         living.addEffect(new MobEffectInstance(MobEffects.DIG_SPEED, 40, 1, true, false, true));
@@ -1207,7 +1207,7 @@ public static final Rarity BROWN_RARITY = Rarity.UNCOMMON;
             () -> new HoeItem(ModTiers.NETHER_BLAZING, new Item.Properties().rarity(Rarity.EPIC).fireResistant()) {
                 @Override public Component getName(ItemStack stack) { return super.getName(stack).copy().withStyle(ChatFormatting.DARK_PURPLE); }
                 @Override public void appendHoverText(ItemStack stack, @Nullable TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
-                    tooltip.add(Component.literal("下界精华制成的装备，拥有极其强大的性能。").withStyle(ChatFormatting.AQUA)); }
+                    tooltip.add(Component.translatable("tooltip.arecadelight.nether_blazing_equipment").withStyle(ChatFormatting.AQUA)); }
                 @Override public void inventoryTick(ItemStack stack, Level level, Entity entity, int slot, boolean selected) {
                     if (!level.isClientSide && selected && entity instanceof LivingEntity living) {
                         living.addEffect(new MobEffectInstance(MobEffects.DIG_SPEED, 40, 1, true, false, true));
@@ -1228,7 +1228,7 @@ public static final Rarity BROWN_RARITY = Rarity.UNCOMMON;
         }
         @Override
         public void appendHoverText(ItemStack stack, @Nullable TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
-            tooltip.add(Component.literal("下界精华制成的装备，拥有极其强大的性能。").withStyle(ChatFormatting.AQUA));
+            tooltip.add(Component.translatable("tooltip.arecadelight.nether_blazing_equipment").withStyle(ChatFormatting.AQUA));
         }
 
         @Override

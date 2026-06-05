@@ -31,7 +31,7 @@ public class KaiKouQiItem extends Item {
 
     @Override
     public void appendHoverText(ItemStack pStack, @Nullable TooltipContext pContext, List<Component> pTooltipComponents, TooltipFlag pIsAdvanced) {
-        pTooltipComponents.add(Component.literal("根据你开口的大小来判断你吃了多少大果")
+        pTooltipComponents.add(Component.translatable("tooltip.arecadelight.kai_kou_qi")
                 .withStyle(ChatFormatting.BLUE));
         super.appendHoverText(pStack, pContext, pTooltipComponents, pIsAdvanced);
     }
